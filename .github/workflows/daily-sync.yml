@@ -1,8 +1,8 @@
-name: Daily Sync from ShiShu Database
+name: Daily Sync from ShiShu Database & Drive
 
 on:
   schedule:
-    # 每日 00:15 UTC = 澳門／香港／台北時間 08:15（緊接 Gemini 08:00 每日更新後自動同步）
+    # 每日 00:15 UTC = 澳門／香港／台北時間 08:15（緊接 Gemini 08:00 每日更新後自動同步書單與水彩插畫）
     - cron: "15 0 * * *"
   workflow_dispatch:
 
@@ -21,20 +21,36 @@ jobs:
         with:
           node-version: 22
 
-      - name: Sync latest issues from Google Apps Script
+      - name: Sync latest issues and watercolor illustrations from Drive
         env:
           SHISHU_SYNC_API_URL: ${{ secrets.SHISHU_SYNC_API_URL }}
         run: node scripts/sync-from-sheet.mjs
 
-      - name: Commit and push updated issues.json
+      - name: Optimize newly downloaded illustrations for fast mobile loading
+        run: |
+          python3 - << 'EOF'
+          import pathlib
+          try:
+            from PIL import Image
+          except ImportError:
+            raise SystemExit(0)
+          for p in pathlib.Path("illustrations").glob("*.jpg"):
+            if p.stat().st_size > 600 * 1024:
+              im = Image.open(p).convert("RGB")
+              im.thumbnail((1152, 864), Image.Resampling.LANCZOS)
+              im.save(p, format="JPEG", quality=86, optimize=True)
+              print(f"Optimized {p.name} -> {p.stat().st_size/1024:.1f} KB")
+          EOF
+
+      - name: Commit and push updated issues.json and illustrations
         run: |
           git config user.name "ShiShu Sync Bot"
           git config user.email "bot@shishu-daily.local"
-          git add data/issues.json
+          git add data/issues.json illustrations/
           if git diff --cached --quiet; then
-            echo "No new issues to commit."
+            echo "No new issues or illustrations to commit."
           else
             DATE_STR=$(TZ="Asia/Macau" date +"%Y.%m.%d")
-            git commit -m "chore(sync): daily sync issues from ShiShu database (${DATE_STR})"
+            git commit -m "chore(sync): daily sync issues and watercolor illustrations (${DATE_STR})"
             git push
           fi
