@@ -1,0 +1,24 @@
+{
+  "name": "拾書 · 每日四書對讀",
+  "short_name": "拾書",
+  "description": "每日圍繞一個深刻人生命題，精選 4 本跨領域好書深度對讀。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f0e6",
+  "theme_color": "#f5f0e6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
