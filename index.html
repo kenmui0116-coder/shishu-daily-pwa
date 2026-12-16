@@ -446,13 +446,19 @@
       shell.className = `card ${cardPaper === "night" ? "night" : ""}`;
       document.getElementById("c-issue").textContent = `${ISSUE_DATA.vol} · ${ISSUE_DATA.theme}`;
       document.getElementById("c-disc").textContent = `${b.num} / ${b.discipline}`;
-      document.getElementById("c-art").innerHTML = b.image
-        ? `<img src="${b.image}" alt="${b.title}" />`
-        : `<div style="padding:20px;text-align:center;color:${cardPaper === "night" ? "#d6cab9" : "#6c5c4c"};font-family:var(--serif);">
+      const artFallbackHtml = `<div style="padding:20px;text-align:center;color:${cardPaper === "night" ? "#d6cab9" : "#6c5c4c"};font-family:var(--serif);">
              <div style="margin-bottom:8px;">${DEFAULT_SVGS[bookIdx] || ""}</div>
              <div style="font-size:20px;margin-bottom:6px;font-weight:600;">《${b.title}》</div>
-             <div style="font-size:12px;opacity:0.85;max-width:280px;margin:0 auto;">${b.artNote || "水彩繪本插畫位置（可點下方替換插畫）"}</div>
+             <div style="font-size:12px;opacity:0.85;max-width:280px;margin:0 auto;">${b.artNote || "插畫將於下次排程自動同步（09:15 / 13:15）"}</div>
            </div>`;
+      const artBox = document.getElementById("c-art");
+      if (b.image) {
+        artBox.innerHTML = `<img src="${b.image}" alt="${b.title}" />`;
+        const imgEl = artBox.querySelector("img");
+        if (imgEl) imgEl.onerror = () => { artBox.innerHTML = artFallbackHtml; };
+      } else {
+        artBox.innerHTML = artFallbackHtml;
+      }
       document.getElementById("c-quote").textContent = `「${q.text}」`;
       document.getElementById("c-subline").textContent = b.subline || "";
       document.getElementById("c-title").textContent = `《${b.title}》`;

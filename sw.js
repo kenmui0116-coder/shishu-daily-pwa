@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shishu-pwa-v3';
+const CACHE_NAME = 'shishu-pwa-v4';
 self.addEventListener('install', (e) => {
   self.skipWaiting();
 });
