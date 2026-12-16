@@ -1095,5 +1095,1069 @@
         "image": "./illustrations/vol05_04_午夜圖書館.jpg"
       }
     ]
+  },
+  {
+    "vol": "VOL. 06",
+    "date": "2026.12.16",
+    "theme": "美與日常的微光",
+    "headline": "我們居住的空間與凝視的細節，如何悄悄安頓靈魂",
+    "summary": "美從來不是遙不可及的殿堂陳設，而是光影落在一張木椅、一碗清湯、一寸苔蘚與一段四季隨筆裡的溫柔秩序。今日四書從歐洲建築、日本陰翳、森林微觀到千年宮廷筆記，帶你重新擦亮雙眼，在尋常日子裡接住微光。",
+    "synthesis": [
+      "建築學告訴我們，空間的線條與比例會悄悄塑造我們內在的情緒秩序。",
+      "日本美學提醒我們，真正溫潤的日常之美往往誕生於柔和的陰影與留白之間。",
+      "自然博物學帶我們蹲下身來，在一平方公尺的苔蘚裡看見整座森林的生命協奏。",
+      "千年隨筆示範了最樸素的抗老之道：對四季與微物保持永不枯竭的細膩感受力。"
+    ],
+    "dailyPrompt": "今天在你的房間或通勤路上，有沒有哪一束光、哪一個角落，讓你心裡突然安靜了一秒？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "建築學",
+        "angle": "空間心理",
+        "title": "幸福的建築",
+        "originalTitle": "The Architecture of Happiness",
+        "author": "艾倫·狄波頓 (Alain de Botton)",
+        "year": "2006",
+        "image": "./illustrations/vol06_01_幸福的建築.jpg",
+        "context": "狄波頓在旅行與遷徙之間敏銳察覺，人很容易受一扇窗、一道牆面或一張椅子的氣質所撫慰或刺傷。他跨越古典希臘、現代主義與北歐極簡，追問為什麼物質形狀能承載精神渴望，寫出一本給普通人的空間美學情書。",
+        "quotes": [
+          {
+            "text": "我們之所以需要美，是因為我們內心渴望秩序與寧靜，卻常在現實裡感到混亂。",
+            "insight": "房子不只是遮風避雨的軀殼，它更像一面鏡子，映照並穩定我們容易飄忽的內在靈魂。"
+          },
+          {
+            "text": "建築向我們承諾了一種幸福，它暗示只要置身其中，我們也能成為更好的自己。",
+            "insight": "空間的線條會潛移默化地邀請人放慢腳步、挺直背脊，這正是環境對心智最溫柔的暗示。"
+          },
+          {
+            "text": "真正動人的設計，往往懂得在功能之外，為人的脆弱留下一處安歇的餘地。",
+            "insight": "冰冷的效率建築令人緊張，唯有兼顧光線、材質與尺度的空間，才能讓疲憊的心真正鬆口氣。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、空間是性格的具象投射",
+            "body": "我們喜歡某種風格的房間，往往是因為那裡藏著我們最想擁有的品質。混亂焦慮的人容易被秩序井然的幾何線條吸引；長期緊繃的人則會在溫潤木質與柔和圓角裡獲得撫慰，美感其實是一種自我補全。"
+          },
+          {
+            "title": "二、材質與光線的情緒語法",
+            "body": "石材的沉穩、松木的暖意、玻璃的通透，都在無聲地與觸覺對話。建築師透過開窗的角度決定陽光何時造訪地板，這種隨時間移動的光影節奏，讓人在室內也能感知季節與晨昏的流轉。"
+          },
+          {
+            "title": "三、日常器物的精神守護",
+            "body": "美不必昂貴，一張比例合宜的木椅或一只素雅的陶杯，同樣能成為日常的錨點。當身邊圍繞著經過用心挑選、經得起時間摩挲的器物，平凡的早晨也會長出安穩的儀式感。"
+          }
+        ],
+        "factTitle": "特殊 Information：普魯斯特的臥室哲學",
+        "factBody": "書中提到作家普魯斯特晚年幾乎足不出戶，卻對房間裡每件家具的質感極度挑剔。狄波頓藉此說明，即便身處狹小斗室，只要空間裡的物件與內心節奏共振，一扇窗也能展開整個宇宙；反之，再豪華的宅邸若缺乏情感連結，也只是一座精緻的旅館。",
+        "meaning": "學會用身體與情緒去挑選生活環境，不再只看坪數與價格，而是問自己：這個角落能讓我成為什麼樣的人？",
+        "takeaways": [
+          "為房間清理出一塊沒有雜物、只留自然光的呼吸角落",
+          "挑選日常器物時，優先感受材質的溫度與長久耐看度",
+          "在感到心煩意亂時，試著去一座喜歡的建築或老街散步"
+        ],
+        "artNote": "拱窗晨光灑落石牆與木椅，野花靜立",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. Warm morning sunlight streaming through a tall arched window into a quiet European room with pale limestone walls, a simple wooden chair, and a small ceramic vase holding wildflowers. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "民藝美學",
+        "angle": "光影哲學",
+        "title": "陰翳禮讚",
+        "originalTitle": "陰翳礼讃 (In Praise of Shadows)",
+        "author": "谷崎潤一郎 (Jun'ichirō Tanizaki)",
+        "year": "1933",
+        "image": "./illustrations/vol06_02_陰翳禮讚.jpg",
+        "context": "1930年代日本正全速西化，刺眼的電燈泡取代了搖曳的燭火與紙門微光。谷崎潤一郎站在時代交界處回望傳統和室、漆器與能劇，寫下這篇傳世隨筆，捍衛東方美學裡那份深邃、含蓄且充滿餘韻的暗處光輝。",
+        "quotes": [
+          {
+            "text": "美不存在於物體本身，而存在於物體與物體之間產生的陰翳波紋與明暗交錯。",
+            "insight": "把所有角落照得雪亮反而殺死了想像力，真正耐看的層次感，往往誕生於半明半昧的過渡地帶。"
+          },
+          {
+            "text": "漆器唯有置身於幽暗的燭光下，那些金粉描繪才會如星辰般甦醒。",
+            "insight": "許多美好的事物需要合適的舞台與節制的亮度，過度曝光只會讓精緻的紋理顯得俗氣。"
+          },
+          {
+            "text": "現代人總急著把陰暗掃地出門，卻沒發現自己同時趕走了沉思所需的靜謐。",
+            "insight": "心靈需要一點不被打擾的微暗空間，才能讓思緒沉澱，聽見平時被強光掩蓋的細微聲音。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、障子紙門過濾出的柔光",
+            "body": "日本傳統建築從不讓正午烈日直撲室內，而是利用深長屋簷與半透明和紙，把強光馴服成如水般漫射的微光。這種柔和亮度消除了銳利邊界，讓木柱與榻榻米呈現出溫厚安靜的色澤。"
+          },
+          {
+            "title": "二、器物與歲月包漿的對話",
+            "body": "西方人愛把銀器擦得閃閃發亮，東方美學卻偏愛手掌長年摩挲後留下的溫潤暗澤。一隻老茶碗、一段發黑的竹柄，因為承載了人的體溫與時間痕跡，才顯得格外親切而有生命力。"
+          },
+          {
+            "title": "三、味覺與視覺的暗處共鳴",
+            "body": "谷崎甚至談到羊羹與味噌湯在黑漆碗裡的模樣：深沉的湯色在微光中彷彿融進碗底，讓人還沒入口就先感受到寧靜。美感從來不只是眼睛的事，而是調動了全副感官的整體氛圍。"
+          }
+        ],
+        "factTitle": "特殊 Information：白紙燈籠與黑漆碗的物理秘密",
+        "factBody": "漆器表面塗有天然生漆，在現代強白光下容易顯得反光刺眼；但生漆的折射率與蠟燭波長極為契合，在照度極低的暖色微光裡，碗緣描金會產生柔和的漫反射。谷崎憑直覺寫出的美感經驗，後來也在光學與視覺心理學上得到印證。",
+        "meaning": "在追求一切都要高清、明亮、即時的時代，重新懂得欣賞模糊、慢熱與留白所帶來的安心感。",
+        "takeaways": [
+          "晚上回家試著只開一盞暖黃小燈，讓視覺先跟著安靜下來",
+          "珍惜身邊用久了產生痕跡的舊物，那是時間留下的專屬印記",
+          "寫作或說話時留三分餘地，不必把每件事都說盡照亮"
+        ],
+        "artNote": "和室障子透出暮色微光，漆碗靜置木桌",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A tranquil traditional Japanese wooden room at dusk with soft shoji paper screens filtering amber light, a dark lacquerware bowl glowing faintly in gentle shadow on a low cedar table. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "博物自然",
+        "angle": "微觀生態",
+        "title": "森林祕境",
+        "originalTitle": "The Forest Unseen: A Year's Watch in Nature",
+        "author": "大衛·喬治·哈思克 (David George Haskell)",
+        "year": "2012",
+        "image": "./illustrations/vol06_03_森林祕境.jpg",
+        "context": "生物學家哈思克做了一個極其安靜的實驗：他沒有遠赴深山探險，而是在田納西州一片原始森林裡畫出一個直徑一公尺的圓圈，命名為「壇城」。接下來整整一年，他每天走進同一塊林地靜坐觀察，寫下季節如何在微塵與苔蘚間輪轉。",
+        "quotes": [
+          {
+            "text": "只要你願意在同一個地方停下來足夠久，整個世界都會自己走到你面前。",
+            "insight": "我們常以為要飛越半個地球才看得見奇觀，其實真正的深度隱藏在反覆凝視同一個角落的耐心裡。"
+          },
+          {
+            "text": "地衣既不是單一植物也不是真菌，它是兩個物種彼此妥協後誕生的共生奇蹟。",
+            "insight": "自然界最頑強的生命往往不是靠掠奪生存，而是在漫長歲月裡學會了互惠與共處。"
+          },
+          {
+            "text": "每一片落葉腐爛的聲音，其實都是森林為明年春天預先譜寫的營養樂章。",
+            "insight": "看似終結與凋零的時刻，在更長的尺度裡只是能量轉換的過門，生命從未真正中斷。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、一平方公尺裡的宇宙尺度",
+            "body": "透過放大鏡與顯微鏡般的筆觸，哈思克看見了冬日雪花落地時的六角結晶、春雨中苔蘚如何像海綿般瞬間甦醒，以及微生物在樹皮縫隙裡的遷徙。微小並不代表貧乏，專注會讓空間無限展開。"
+          },
+          {
+            "title": "二、人類感官之外的隱形網絡",
+            "body": "這本書不斷提醒讀者跳出人類中心視角：鳥類能看見我們看不見的紫外線羽毛訊號，樹根底下則靠真菌菌絲傳遞養分與危機警報。森林不是孤立樹木的集合，而是一張彼此扶持的地下通訊網。"
+          },
+          {
+            "title": "三、科學理性與詩意凝視的合流",
+            "body": "哈思克既能精準計算樹木蒸散作用的水分張力，也能靜靜聆聽蟬蛻殼時的微響。他證明了嚴謹的科學知識不會削弱浪漫，反而能讓我們對眼前的草木生出更深沉的敬畏。"
+          }
+        ],
+        "factTitle": "特殊 Information：森林壇城 (Mandala) 的設計巧思",
+        "factBody": "哈思克刻意選擇面積不到一平方公尺的圓圈作為觀測點，並借用藏傳佛教「壇城」之名。壇城象徵宇宙的微縮模型，完成後終將被風吹散；這片林地也是如此，沒有圍欄也沒有人工干預，一年後研究結束，一切繼續按自然節律生長與消長。",
+        "meaning": "治癒現代人的「遠方焦慮」，學會在每日經過的樹下、公園長椅與窗台盆栽裡，練就看見奇蹟的眼睛。",
+        "takeaways": [
+          "在自家附近選一棵樹或一條小徑，連續觀察它一個月的變化",
+          "出門散步時偶爾放慢速度，試著分辨三種以上鳥鳴或葉片形狀",
+          "接納生命裡的冬眠與枯萎期，那是下一次發芽前的必要蓄積"
+        ],
+        "artNote": "林間苔蘚與捲曲嫩蕨，落葉承接晨光",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A poetic close-up of a mossy old-growth forest floor with tiny curled ferns, fallen leaves, dew-kissed lichen, and dappled golden sunlight filtering through tall canopy trees. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "散文隨筆",
+        "angle": "生活凝視",
+        "title": "枕草子",
+        "originalTitle": "枕草子 (The Pillow Book)",
+        "author": "清少納言 (Sei Shōnagon)",
+        "year": "約 1002",
+        "image": "./illustrations/vol06_04_枕草子.jpg",
+        "context": "一千年前平安時代的京都宮廷裡，才女清少納言把日常見聞、季節流轉、宮中趣事與個人好惡隨手寫在珍貴的紙張上，墊在枕邊作筆記。她不寫宏大歷史，只寫春天黎明的天色、夏天螢火蟲飛過，以及一切讓人心跳加速的可愛事物。",
+        "quotes": [
+          {
+            "text": "春天是破曉的時候最好。漸漸發白的山頭泛起微亮，紫紅色的雲彩細細地橫亙在天邊。",
+            "insight": "真正的幸福感不需要驚天動地，它常常藏在清晨五分鐘內迅速變換的天色裡，只獎賞早起抬頭的人。"
+          },
+          {
+            "text": "凡是小小的東西，都格外令人覺得可愛。",
+            "insight": "嬰兒的手指、瓷器裡的小雀、剛抽出來的嫩芽，清少納言教我們用柔軟的心去珍惜生命最初的模樣。"
+          },
+          {
+            "text": "比起一味追求宏大莊嚴，我更迷戀那些在瞬間閃耀、隨即消逝的機智與微光。",
+            "insight": "懂得捕捉日常碎片並為它命名的人，永遠不會覺得生活無聊，因為每一天都充滿可被記錄的驚喜。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、把生活分類成詩的清單美學",
+            "body": "《枕草子》最迷人的體裁是「類聚」：例如「讓人心動的東西」、「令人掃興的事」、「可愛之物」。這種看似隨性的清單，其實是一種主動整理世界的方式——透過不斷追問什麼令自己快樂，人就能看清自己的靈魂形狀。"
+          },
+          {
+            "title": "二、四季感官的極致敏銳度",
+            "body": "春看山嵐微紫，夏聽夜雨螢光，秋賞歸雁成行，冬愛炭火白雪。清少納言用極短的句子定格每個季節最具代表性的瞬間，讓千年後的我們讀來依然能聞到當時空氣裡的濕度與溫度。"
+          },
+          {
+            "title": "三、坦率做自己的幽默與傲骨",
+            "body": "在禮教森嚴的宮廷裡，她毫不掩飾對庸俗舉止的吐槽，也大方讚美令自己傾心的人與物。這份真誠與犀利讓全書充滿鮮活的生命力，絲毫沒有千年古籍的沉悶與說教氣息。"
+          }
+        ],
+        "factTitle": "特殊 Information：隨筆文學的始祖與「枕草子」由來",
+        "factBody": "當時紙張極為昂貴，清少納言得到皇后贈予的大量白紙後，曾笑說要拿來當枕頭用，這便是書名「枕草子」的由來。此書與《源氏物語》並稱平安文學雙璧，更開創了日本「隨筆」（Zuihitsu）文類的先河，影響後世無數散文家。",
+        "meaning": "建立屬於自己的「日常美好清單」，用主動記錄的習慣對抗日復一日的麻木與遺忘。",
+        "takeaways": [
+          "在筆記本裡開一頁「令我心情變好的小事」，隨時累積至少二十條",
+          "換季時刻意找一天早起或黃昏出門，專門觀察一次天空與風的變化",
+          "對生活中的無趣與小確幸都保持誠實，寫下屬於你自己的生活觀察"
+        ],
+        "artNote": "春梅初綻晨霧輕籠，木廊前紙筆靜候",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. Delicate pale pink plum blossoms and soft morning mist outside a quiet wooden veranda, a traditional inkstone and handmade cream paper resting gently beside a ceramic teacup. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
+  },
+  {
+    "vol": "VOL. 07",
+    "date": "2026.12.17",
+    "theme": "睡眠與夢境的秘密世界",
+    "headline": "關燈之後，大腦與潛意識如何展開深夜修復工程",
+    "summary": "我們把三分之一的人生交給黑夜，卻常常對睡著後的自己一無所知。今日四書橫跨神經科學、精神分析、中世紀夜史與當代小說，揭開大腦在黑暗裡洗刷疲勞、編織夢境、保存記憶與重塑心靈的秘密。",
+    "synthesis": [
+      "神經科學證明，睡眠不是關機休息，而是大腦清理毒素與重整記憶的高峰時刻。",
+      "精神分析提醒我們，夢境用象徵與偽裝說話，替白天的壓抑找一條安全出口。",
+      "歷史學揭示了工業時代之前的「兩段式睡眠」，證明夜半醒來曾是人類最寧靜的祈禱與沉思時光。",
+      "文學小說則把內心深處的孤獨與平靜，化作一座無聲下雪、等待靈魂安歇的夢境小鎮。"
+    ],
+    "dailyPrompt": "如果今晚你會做一個不用向任何人交代的夢，你最希望夢見哪一個安靜的畫面？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "睡眠神經學",
+        "angle": "大腦修復",
+        "title": "為什麼要睡覺？",
+        "originalTitle": "Why We Sleep",
+        "author": "馬修·沃克 (Matthew Walker)",
+        "year": "2017",
+        "image": "./illustrations/vol07_01_為什麼要睡覺.jpg",
+        "context": "加州大學柏克萊分校神經科學教授沃克，整合二十年睡眠實驗室研究寫成此書。他用明確的腦波與生理數據指出，睡眠不足不只是隔天精神不好，更會悄悄動搖免疫系統、情緒調節與長期記憶的根基。",
+        "quotes": [
+          {
+            "text": "睡眠是大自然賜予人類最有效、也最溫柔的長生不老藥。",
+            "insight": "許多人花大錢買保健品卻捨不得早睡一小時，其實身體最深層的修復只發生在熟睡的黑暗裡。"
+          },
+          {
+            "text": "快速動眼期就像一場深夜的情緒療癒，替痛苦的記憶剝除尖銳的刺。",
+            "insight": "經歷難過的事後好好睡一覺，隔天之所以沒那麼痛，是因為夢境幫你把情緒與事實分開存放。"
+          },
+          {
+            "text": "我們是唯一會為了瑣事而刻意剝奪自己睡眠的物種。",
+            "insight": "把熬夜當作勤奮勳章，本質上是向未來的健康與專注力預支高利貸。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、深層睡眠與記憶搬家",
+            "body": "白天學到的新知識暫存在空間有限的海馬迴裡，就像一張寫滿字的便條紙。到了深層非快速動眼期，慢波腦電波會像溫柔的快遞員，把重要記憶安全搬運至大腦皮質長期歸檔，同時清空暫存區迎接明天。"
+          },
+          {
+            "title": "二、膠淋巴系統的夜間大掃除",
+            "body": "清醒時腦細胞緊密相連，入睡後腦脊液通道會擴張，像夜班清潔車一樣沖洗掉白天累積的代謝廢物與β-類澱粉蛋白。這也是為什麼長期缺覺會讓人覺得腦袋像蒙了一層霧。"
+          },
+          {
+            "title": "三、咖啡因與藍光的隱形時差",
+            "body": "睡前滑手機不只是看了什麼內容，藍光還會直接欺騙視交叉上核，讓褪黑激素延後分泌。再加上咖啡因長達數小時的半衰期，許多人以為自己睡著了，大腦其實整晚都停留在淺眠警戒中。"
+          }
+        ],
+        "factTitle": "特殊 Information：單半球睡眠的海洋奇觀",
+        "factBody": "書中提到海豚與部分候鳥演化出「單半球慢波睡眠」：牠們能讓左腦進入深層休息，同時保持右腦清醒以維持游泳與換氣，過一段時間再左右交換。人類沒有這種雙核切換能力，因此更需要完整而連續的七至九小時夜間睡眠。",
+        "meaning": "停止為睡覺感到愧疚，把準時上床當作每天對大腦與身體最鄭重的保養儀式。",
+        "takeaways": [
+          "固定每天起床時間，比強迫自己幾點睡著更能校準生理時鐘",
+          "睡前一小時調暗室內燈光，把手機留在臥室門外充電",
+          "遇到卡關的難題或情緒低潮，先好好睡一覺再作重大決定"
+        ],
+        "artNote": "閣樓星空被窩裡安睡，螢火微光輕舞",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A peaceful person sleeping curled under a soft indigo starry quilt in a cozy wooden attic bedroom, tiny warm golden fireflies drifting gently through the quiet night air above the bed. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "精神分析",
+        "angle": "潛意識符號",
+        "title": "夢的解析",
+        "originalTitle": "Die Traumdeutung (The Interpretation of Dreams)",
+        "author": "西格蒙德·佛洛伊德 (Sigmund Freud)",
+        "year": "1899",
+        "image": "./illustrations/vol07_02_夢的解析.jpg",
+        "context": "1899年底出版的這部經典，標誌著現代精神分析的誕生。佛洛伊德主張夢境並非毫無意義的神經雜訊，而是通往潛意識的「皇家大道」，記錄著人們清醒時不敢承認、卻在夜裡悄悄浮現的渴望與焦慮。",
+        "quotes": [
+          {
+            "text": "夢是願望的達成，即便那些願望在醒來後連我們自己都認不出來。",
+            "insight": "夢境常常把現實中受挫的渴望改頭換面，用奇異的劇情替心靈完成一次無害的補償。"
+          },
+          {
+            "text": "夢境的運作懂得把千絲萬縷的情緒，壓縮進一個看似微不足道的小物件裡。",
+            "insight": "有時夢見一把打不開的鎖或一間舊房間，背後承載的其實是多年累積的關係與選擇重量。"
+          },
+          {
+            "text": "對夢境的詮釋，是認識心靈深處秘密活動的康莊大道。",
+            "insight": "與其急著上網查吉凶解夢，不如問問自己：這個畫面讓我想起最近生活中的哪份感受？"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、顯夢與隱夢的雙層結構",
+            "body": "我們早上記得的零碎劇情稱為「顯夢」，背後真正牽動情緒的焦慮則是「隱夢」。潛意識像一位謹慎的編劇，在睡夢中把尖銳的真實感受包裝成象徵與隱喻，以免情緒太過劇烈而把人驚醒。"
+          },
+          {
+            "title": "二、凝縮與移置的夢境修辭",
+            "body": "夢裡的人物常同時擁有母親的聲音與同事的臉孔（凝縮），或是把對工作的不滿轉移到一隻遺失的鞋子上（移置）。理解這種跳躍邏輯，我們就能明白為什麼夢境總是既荒誕又令人莫名動容。"
+          },
+          {
+            "title": "三、白日殘留的再編織",
+            "body": "夢的原料往往取自當天看過的一句話、一個路人或一抹晚霞，但潛意識會把這些新鮮碎片縫進童年的情感底色裡。舊傷與近憂在夢裡相遇，提醒著我們哪些心結尚未真正放行。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何佛洛伊德把出版年寫成 1900",
+        "factBody": "《夢的解析》實際印行於 1899 年 11 月，但佛洛伊德與出版商刻意將版權頁年份印成「1900」，象徵這本書將開啟一個全新的心理學世紀。雖然最初幾年僅賣出幾百本，它卻徹底改變了人類理解自我內在與現代文學藝術的語言。",
+        "meaning": "把偶爾出現的怪夢當成一封來自內心的匿名信，溫柔傾聽清醒時被忙碌壓抑的真實感受。",
+        "takeaways": [
+          "床頭放一本小筆記，醒來兩分鐘內記下夢裡最強烈的顏色或情緒",
+          "分析夢境時少問「這代表會發生什麼」，多問「這像我現在的什麼處境」",
+          "允許自己有矛盾與脆弱的念頭，不必用過高的道德標準審判潛意識"
+        ],
+        "artNote": "月光圖書館旋轉木梯，黃銅鑰匙輕浮",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A gentle dreamlike spiral wooden staircase descending into a moonlit library filled with floating brass keys, antique pocket watches, and soft velvet curtains. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "文化史",
+        "angle": "夜間生活史",
+        "title": "黑夜的歷史",
+        "originalTitle": "At Day's Close: Night in Times Past",
+        "author": "羅傑·埃克奇 (A. Roger Ekirch)",
+        "year": "2005",
+        "image": "./illustrations/vol07_03_黑夜的歷史.jpg",
+        "context": "歷史學家埃克奇翻閱數百年來的日記、法庭紀錄、醫學手冊與文學作品，重現了電燈發明之前人類與黑夜相處的真實樣貌。他驚訝地發現，現代人習以為常的「一覺睡到天亮」，其實是相當晚近才出現的工業化產物。",
+        "quotes": [
+          {
+            "text": "在人造光源統治世界之前，人類曾經在夜半時分共享一段神聖的清醒時刻。",
+            "insight": "先祖們並沒有把深夜當成浪費，而是在兩段睡眠之間靜靜閱讀、祈禱、交談或寫下思緒。"
+          },
+          {
+            "text": "關上門窗之後，黑夜不只是危險的藏身處，也是窮人與靈魂獲得自由的避難所。",
+            "insight": "白天屬於勞動與階級規範，唯有夜幕降臨時，許多人才能真正擁有屬於自己的時間與想像。"
+          },
+          {
+            "text": "我們用白晝般的燈火消滅了黑暗，卻也失去了仰望星空的敬畏與夜的節奏。",
+            "insight": "永不熄滅的城市燈海讓人忘了疲倦，有時適度讓夜晚暗下來，身體反而找回久違的平靜。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、被遺忘的「第一覺」與「第二覺」",
+            "body": "中世紀與近代早期的歐洲人通常在日落後不久睡下「第一覺」，約四小時後於半夜自然醒來，維持一兩個小時清醒，稱為「守夜時刻」（the watch），接著再睡「第二覺」直到黎明。這段夜半清醒常被用來沉思或夫妻低語。"
+          },
+          {
+            "title": "二、燭火時代的危險與親密",
+            "body": "在沒有路燈的年代，天黑後出門需要火把或提燈引路，火災、盜賊與迷路是真實的日常威脅。也正因如此，家戶圍爐而坐的夜晚顯得格外溫暖緊密，口述故事與民謠都在此刻代代相傳。"
+          },
+          {
+            "title": "三、工業革命如何奪走黑夜",
+            "body": "隨著煤氣燈與電燈普及，工廠開始輪班制，夜晚被重新定義為「可以繼續生產的白天」。連續八小時的壓縮睡眠成為效率標準，半夜醒來反而被現代醫學貼上「失眠」的焦慮標籤。"
+          }
+        ],
+        "factTitle": "特殊 Information：半夜醒來不必慌張的歷史安慰",
+        "factBody": "埃克奇的研究後來被多位睡眠心理學家引用：如果你偶爾在凌晨三點自然醒來，只要不看手機、不開大燈，這其實只是身體短暫喚醒了古老的「分段睡眠」記憶。放下對「必須一覺到天亮」的執念，反而更容易安然睡回第二覺。",
+        "meaning": "重新與黑夜和解，不再把偶爾的半夜醒來視為失敗，也懂得在睡前保留一段遠離螢幕的微光時光。",
+        "takeaways": [
+          "若半夜醒來睡不著，別看時鐘也別焦慮，靜靜閉目深呼吸或聽段輕柔聲音",
+          "睡前一小時體驗「無螢幕微光時刻」，像古人一樣聊天、寫日記或發呆",
+          "偶爾到光害少的地方看看夜空，感受真正黑暗包覆身心的放鬆感"
+        ],
+        "artNote": "月色石板古巷靜謐，小屋窗前燭火微明",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A quiet historic European cobblestone village lane at midnight bathed in silver moonlight, a single warm candle glowing behind a frosted cottage window and an iron lantern in the distance. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "奇幻文學",
+        "angle": "意識寓言",
+        "title": "世界盡頭與冷酷仙境",
+        "originalTitle": "世界の終りとハードボイルド・ワンダーランド",
+        "author": "村上春樹 (Haruki Murakami)",
+        "year": "1985",
+        "image": "./illustrations/vol07_04_世界盡頭與冷酷仙境.jpg",
+        "context": "這部獲得谷崎潤一郎獎的長篇小說以雙線交錯展開：一邊是充滿資訊戰與地下怪物的「冷酷仙境」，另一邊是沒有時間、沒有記憶、只有金毛獨角獸與高牆的「世界盡頭」。兩條線最終指向同一個秘密——一切都發生在主角自己的意識深處。",
+        "quotes": [
+          {
+            "text": "只要心裡還有一絲不願放棄的溫度，人就永遠無法真正走進徹底的忘卻。",
+            "insight": "遺忘看似能免除痛苦，但那些曾經愛過與失去的記憶，正是構成「我是誰」的最後憑據。"
+          },
+          {
+            "text": "這座被高牆包圍的城鎮沒有痛苦，也沒有失去，只因為這裡的一切都不會再改變。",
+            "insight": "完美無缺的安穩往往以放棄熱愛與成長為代價，真實的生命總是帶著一點裂痕與風險。"
+          },
+          {
+            "text": "每個人心裡都藏著一個世界盡頭，在白雪靜靜落下的圖書館裡保存著舊夢。",
+            "insight": "我們都在外面的世界奔波應對，同時在內心深處保留一座只有自己進得去的安靜避風港。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、雙軌意識的平行隱喻",
+            "body": "現實世界的計算士被迫在腦內進行危險的意識編輯，而他內心建構的「世界盡頭」則是一個把影子與本體剝離的封閉烏托邦。村上春樹藉此寫出現代人在社會角色與內在靈魂之間的深刻裂縫。"
+          },
+          {
+            "title": "二、影子與記憶的抉擇",
+            "body": "走進高牆小鎮前，居民必須剪去自己的影子，並交出曾經愛過的人的記憶，從此過著平靜卻毫無波瀾的日子。主角面臨的終極考驗是：要逃回充滿危險與遺憾的現實，還是留下來守護自己親手創造的靜謐幻境？"
+          },
+          {
+            "title": "三、在圖書館讀夢的溫柔儀式",
+            "body": "小鎮裡的「夢讀」工作，是每天晚上用手觸摸獨角獸頭骨，從中讀出飄散的舊夢光影。這種極富詩意的意象，象徵著人即便被時間推著向前，依然渴望透過回憶與藝術，替消逝的過往留下一盞微光。"
+          }
+        ],
+        "factTitle": "特殊 Information：腦科學與小說設定的奇妙呼應",
+        "factBody": "小說裡「意識核」與「影子分離」的設定雖屬奇幻，卻精準呼應了神經心理學對內隱記憶與自我意識的研究。書中金毛獸在寒冬死去、把城市裡的「心」吸收帶走的橋段，更成為當代文學裡關於記憶與創傷最經典的隱喻之一。",
+        "meaning": "看清逃避與真實的代價：真正的平靜不是把心鎖進高牆，而是帶著完整的記憶與影子勇敢生活。",
+        "takeaways": [
+          "問問自己，生活中有沒有哪個「高牆」是為了躲避受傷而築起的？",
+          "保留一首老歌或一本舊書，作為自己專屬的心靈圖書館座標",
+          "接納記憶裡的不完美與遺憾，因為它們讓你成為有血有肉的自己"
+        ],
+        "artNote": "暮雪高牆靜鎮，金毛獨角獸立於冰河畔",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A serene snow-covered walled town at twilight where gentle golden-furred unicorns stand peacefully beside a quiet frozen river and an old stone library tower. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
+  },
+  {
+    "vol": "VOL. 08",
+    "date": "2026.12.18",
+    "theme": "語言如何塑造思考",
+    "headline": "我們說出口的每一個詞，都在悄悄畫出世界的邊界",
+    "summary": "語言不只是傳遞訊息的工具，它更像一副隱形的眼鏡，決定了我們如何切分顏色、感受方向、理解愛情與面對孤獨。今日四書從認知演化、跨文化語義、概念隱喻到書信詩學，帶你聽見語言背後那股塑造靈魂的力量。",
+    "synthesis": [
+      "演化心理學證明，人類天生具備一套精密的語言本能，不必靠刻意背誦就能編織無限句子。",
+      "人類語言學告訴我們，母語的詞彙與文法會引導注意力，讓我們對某些細節格外敏銳。",
+      "認知科學揭示了日常對話裡藏著大量隱喻結構，我們其實是透過比喻來理解抽象世界。",
+      "詩人書信則提醒我們，語言終究有窮盡之處，真正重要的問題需要用整個生命去活出答案。"
+    ],
+    "dailyPrompt": "最近你最常對自己說的一句口頭禪是什麼？如果換個溫柔一點的詞彙，你的感受會不會跟著改變？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "語言學",
+        "angle": "認知演化",
+        "title": "語言本能",
+        "originalTitle": "The Language Instinct",
+        "author": "史蒂芬·平克 (Steven Pinker)",
+        "year": "1994",
+        "image": "./illustrations/vol08_01_語言本能.jpg",
+        "context": "哈佛大學心理學與語言學家平克，站在喬姆斯基「普遍文法」的基礎上寫下這部科普經典。他反駁「語言只是文化發明」的觀點，指出說話對人類而言就像蜘蛛結網般自然，是一套深植於大腦演化裡的精密生物本能。",
+        "quotes": [
+          {
+            "text": "語言不是文化的發明，而是人類與生俱來的生物本能，就像大象的鼻子一樣獨特。",
+            "insight": "三歲小孩沒學過文法書卻能說出從未聽過的正確句子，證明我們腦中早就內建了一台文法引擎。"
+          },
+          {
+            "text": "只要掌握有限的詞彙與規則，人類就能在瞬間組合出宇宙中從未出現過的句子。",
+            "insight": "語言最迷人的奇蹟在於「離散無窮性」——有限的積木，卻能搭出無限的思考與故事。"
+          },
+          {
+            "text": "沒有所謂落後的語言，每一種方言與手語都擁有同樣驚人的複雜度與表達力。",
+            "insight": "語言的尊嚴不在於腔調是否標準，而在於它能否精準承載一個族群的喜怒哀樂與記憶。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、心語與大腦的內在翻譯機",
+            "body": "我們在開口說話前，腦中先有一套比任何母語都更快的「心語」（Mentalese）在運轉。說話的過程，就是把多維度的念頭壓縮成一條線性的聲音序列；聽懂別人的話，則是把聲音重新解壓縮回概念。"
+          },
+          {
+            "title": "二、自然手語的誕生奇蹟",
+            "body": "書中最動人的案例之一，是尼加拉瓜聽障兒童在沒有老師教導的情況下，自發聚在一起創造出擁有完整時態與文法的全新手語。這證明語言不是被動模仿，而是大腦迫切渴望連結的本能衝動。"
+          },
+          {
+            "title": "三、為何我們總是聽得出弦外之音",
+            "body": "語言學不只是字面定義的堆疊，大腦還會同步運算語氣、停頓與說話者的意圖。這也是為什麼機器翻譯曾長期卡關，而人類卻能在一句簡單的「沒事」裡聽出千言萬語。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「水牛」能組成合法英文句子",
+        "factBody": "語言學界有一個著名例句：「Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo.」這句由八個相同發音組成的句子在文法上完全合法，意為「水牛城的水牛所欺負的水牛城水牛，也欺負水牛城水牛」。平克藉此展示人類大腦處理巢狀句構的驚人能力。",
+        "meaning": "對自己的表達能力多一點信心：你天生就擁有把無形思緒化為語言的精密裝備，欠缺的往往只是整理想法的靜氣。",
+        "takeaways": [
+          "觀察身邊幼童剛學說話時的「創造性錯誤」，你會看見文法本能如何運作",
+          "試著把腦中糾結的事寫下來，迫使「心語」轉成線性文字，焦慮常會減半",
+          "尊重不同方言與口音，每種語言都是人類大腦演化出的珍貴結晶"
+        ],
+        "artNote": "陽光樹屋畫室裡，鳴禽棲於枝頭伴讀",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A bright sunlit wooden treehouse study where colorful little songbirds perch on curved branches beside an open blank sketchbook and smooth wooden blocks. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "人類學",
+        "angle": "文化視角",
+        "title": "透過語言看世界",
+        "originalTitle": "Through the Language Glass",
+        "author": "蓋伊·多伊徹 (Guy Deutscher)",
+        "year": "2010",
+        "image": "./illustrations/vol08_02_透過語言看世界.jpg",
+        "context": "語言學家多伊徹從一個十九世紀的謎題出發：為什麼荷馬史詩裡把大海形容為「酒紅色的」，而且古希臘文獻幾乎找不到「藍色」這個詞？他抽絲剝繭地追查色彩詞彙與空間方位的演變，探討母語究竟如何悄悄引導我們的雙眼。",
+        "quotes": [
+          {
+            "text": "語言並不會限制我們能理解什麼，但它會迫使我們在每一次開口時不得不注意什麼。",
+            "insight": "語言的真正威力不在「禁止」，而在「強制關注」——你的母語要求你說出什麼，你的大腦就會優先記住什麼。"
+          },
+          {
+            "text": "有些澳洲原住民語言不用左右前後，而是永遠用東西南北來描述一隻螞蟻的位置。",
+            "insight": "當一個人從小必須用絕對方位說話，他的腦中就會自動長出一座永不迷路的內建羅盤。"
+          },
+          {
+            "text": "我們以為顏色是客觀存在於眼睛裡的，其實「藍色」是人類語言演進史上最晚登場的色彩之一。",
+            "insight": "文化與詞彙幫我們把連續的光譜切分成塊，有了名字之後，原本模糊的差別才變得清晰可見。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、為何古人看不見「藍色」的字眼",
+            "body": "多伊徹整理各大古文明文獻發現，所有語言發展色彩詞彙幾乎都遵循固定順序：先有黑白，接著出現紅、黃、綠，最後才是藍。因為大自然裡很少有能輕易握在手裡的藍色顏料，沒有迫切需求，語言便遲遲沒有為藍天命名。"
+          },
+          {
+            "title": "二、性別文法帶來的聯想濾鏡",
+            "body": "在德文裡「橋」是陰性詞，在西班牙文裡卻是陽性詞。心理實驗顯示，德語母語者形容橋時愛用「優雅、修長」，西語母語者則傾向「堅固、雄偉」。詞性標記會在不知不覺中替物體塗上性格色彩。"
+          },
+          {
+            "title": "三、空間座標塑造的身體記憶",
+            "body": "習慣說「左邊、右邊」的現代人，閉上眼轉兩圈就會搞混方向；但永遠說「東北方那張椅子」的庫克薩尤爾族人，即使在陌生室內也能精準指出北方。語言訓練的不只是嘴皮，更是整套空間感知系統。"
+          }
+        ],
+        "factTitle": "特殊 Information：荷馬的「酒紅色大海」謎題",
+        "factBody": "1858 年英國首相格萊斯頓在研究《奧德賽》時驚訝發現，荷馬竟從未用過「藍色」一詞，甚至把綿羊與大海都稱為「酒色」。多伊徹指出，這並非古希臘人是色盲，而是當時的詞彙系統更看重光線的明暗與閃耀程度，而非現代意義上的色相。",
+        "meaning": "學習第二語言或新詞彙，就像替自己多配一副眼鏡，能讓你看見原本視而不見的細微風景。",
+        "takeaways": [
+          "學習一個外語裡中文沒有對應詞的單字，體會全新的情緒或光影切片",
+          "試著不用「開心、難過」兩個大詞，改用三個具體的形容詞描述今天的心情",
+          "外出散步時練習記住太陽方位，感受從「左右」切換到「東西南北」的視角變化"
+        ],
+        "artNote": "石拱窗外碧海藍天，稜鏡折射虹光",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A poetic view of a deep turquoise sea meeting a pale sky through an arched stone window, a glass prism on the wooden sill casting soft rainbow light across the table. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "認知科學",
+        "angle": "隱喻思維",
+        "title": "我們賴以生存的譬喻",
+        "originalTitle": "Metaphors We Live By",
+        "author": "喬治·萊考夫、馬克·詹森 (George Lakoff & Mark Johnson)",
+        "year": "1980",
+        "image": "./illustrations/vol08_03_我們賴以生存的譬喻.jpg",
+        "context": "認知語言學家萊考夫與哲學家詹森合著的這部開創性作品，徹底打破了「隱喻只是詩人的修辭點綴」這項成見。他們指出，人類的日常思維與行動本身就是靠隱喻搭建起來的，我們如何比喻一件事，就決定了我們如何對待它。",
+        "quotes": [
+          {
+            "text": "隱喻不只是語言的花邊，人類整個概念系統在本質上都是隱喻性的。",
+            "insight": "我們無法憑空思考「時間」或「情緒」，必須借用「金錢」、「空間」或「溫度」來理解它們。"
+          },
+          {
+            "text": "如果我們把「爭論」比喻成「戰爭」，我們就會下意識地想擊敗對方，而不是一起尋找真相。",
+            "insight": "換一個隱喻就換了一種活法：當你把對話想成「雙人舞」而非「攻防戰」，關係的張力立刻不同。"
+          },
+          {
+            "text": "「時間就是金錢」這個隱喻，讓現代人學會把每一分鐘都當成會耗盡的稀缺資源。",
+            "insight": "概念隱喻會悄悄塑造社會制度——因為時間像錢，我們才會有計時工資、浪費時間與節省時間。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、方位隱喻裡的身心連結",
+            "body": "「開心是向上，難過是向下」（情緒高昂、跌入谷底）、「更多是向上，更少是向下」。這些方向感並非隨意約定，而是源自人類身體經驗：快樂時抬頭挺胸，悲傷或生病時身體自然垂落。"
+          },
+          {
+            "title": "二、把人生當作旅程或建築",
+            "body": "當你說「這段關係走到十字路口」或「這段論點根基不穩」，你已經啟動了「愛情是旅程」與「理論是建築」的底層程式。每個隱喻都會照亮一部分真相，同時也遮蔽了另一部分可能。"
+          },
+          {
+            "title": "三、改寫生命腳本的隱喻覺察",
+            "body": "許多人的痛苦來自被單一隱喻綁架，例如把「職場」比喻成「戰場」、把「年華」比喻成「流逝的沙漏」。只要有意識地替困境換上更寬容的比喻，大腦就能立刻找到原本看不見的出路。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「溫暖」總是連結著「善意」",
+        "factBody": "心理學家後來進行過著名的「熱咖啡實驗」：讓受試者短暫捧著一杯熱咖啡（而非冰咖啡）後，再評估陌生人的性格，結果捧熱杯的人普遍覺得對方更「親切慷慨」。這印證了本書核心觀點——抽象的情感「善意」，在嬰兒時期就和物理上的「溫暖懷抱」緊密綁在一起。",
+        "meaning": "聽見自己習慣使用的比喻，當你感到無力時，試著把「卡關的戰場」改寫成「正在探索的花園」。",
+        "takeaways": [
+          "留意自己形容工作與親密關係的詞彙，找出背後的隱喻是戰爭、交易還是旅程",
+          "下次與家人意見不合時，刻意把心態從「贏得辯論」切換成「一起拼拼圖」",
+          "給自己低潮期取一個溫柔的比喻，例如「正在冬眠的種子」而非「壞掉的機器」"
+        ],
+        "artNote": "林間石階蜿蜒過木橋，紙燈籠微光引路",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A winding sunlit garden path of mossy stepping stones leading onto an arched wooden bridge over a calm stream lined with glowing paper lanterns. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "詩歌散文",
+        "angle": "靈魂書信",
+        "title": "給青年詩人的信",
+        "originalTitle": "Briefe an einen jungen Dichter (Letters to a Young Poet)",
+        "author": "萊納·瑪利亞·里爾克 (Rainer Maria Rilke)",
+        "year": "1929",
+        "image": "./illustrations/vol08_04_給青年詩人的信.jpg",
+        "context": "1903至1908年間，年輕軍校生卡普斯寄出自己的詩作，向當時已負盛名的德語詩人里爾克請益寫作與人生迷惘。里爾克回以十封極為真摯深沉的長信，談孤獨、談藝術、談等待與愛情，成為百年來無數青年案頭的心靈燈塔。",
+        "quotes": [
+          {
+            "text": "你要愛你的寂寞，並且負擔它所帶來的痛苦，發出美好的怨訴。",
+            "insight": "孤獨不是需要趕快逃離的缺陷，而是所有真正創造力與自我對話得以發生的安靜土壤。"
+          },
+          {
+            "text": "請對你心中所有未解的問題保持耐心，試著去愛那些問題本身，就像鎖著的房間。",
+            "insight": "不要急著索取現成答案，因為現在的你還沒有活出配得上那個答案的生命厚度。"
+          },
+          {
+            "text": "在最深沉的夜裡問自己：如果我不寫作是否就會死去？若是，那就依循這份必然性去生活。",
+            "insight": "真正的志業不是為了外界掌聲，而是靈魂內部無法被別的事物替代的呼吸。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、停止向外張望的創作誠實",
+            "body": "面對青年詢問「我的詩寫得好不好」，里爾克溫柔卻堅定地拒絕給出評價。他提醒青年不要總想著別人會怎麼看，而是轉身走進自己內心的深井，去寫童年記憶、寫身邊最平凡的日常事物。"
+          },
+          {
+            "title": "二、把問題「活」成答案的哲學",
+            "body": "現代人習慣遇到困惑就立刻搜尋標準答案，里爾克卻教導一種截然不同的時間感：有些人生難題無法靠思考解開，你只能帶著它繼續生活、犯錯、去愛，直到某一天在不知不覺中活進了答案裡。"
+          },
+          {
+            "title": "三、關於悲傷與等待的尊嚴",
+            "body": "當痛苦降臨，不要急著用熱鬧麻痺自己。里爾克認為，重大的悲傷往往意味著某種新的力量正悄悄進入體內，就像樹木在寒冬裡把養分收進根部，安靜等待屬於自己的春天到來。"
+          }
+        ],
+        "factTitle": "特殊 Information：跨越多個國度的十年書信友情",
+        "factBody": "里爾克寫給卡普斯的這十封信跨越了巴黎、羅馬、瑞典與布拉格，寄出時他自己也正處於經濟拮据與創作轉折的孤獨時期。1926年里爾克辭世後，卡普斯才將這些珍貴信件整理出版，讓原本只屬於兩個人的深夜對話，成為照亮全球讀者的經典。",
+        "meaning": "在資訊過載、人人急著給建議的時代，學會留給自己一封不急著寄出的長信，安靜陪伴尚未成熟的疑問。",
+        "takeaways": [
+          "挑一個無人打擾的晚上，寫一封信給正在困惑中的自己，只提問、不急著下結論",
+          "當你因為某件創作或決定而害怕評價時，先問自己：這件事對我有多必要？",
+          "練習在獨處時不馬上滑手機填滿空白，給內心的聲音留一點浮現的時間"
+        ],
+        "artNote": "秋雨窗前古舊木書桌，鋼筆與火漆信封",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. An antique wooden writing desk beside a rain-streaked window in autumn, a classic fountain pen, cream envelopes with red wax seals, and golden leaves drifting outside. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
+  },
+  {
+    "vol": "VOL. 09",
+    "date": "2026.12.19",
+    "theme": "散步的哲學與步速",
+    "headline": "用雙腳丈量世界的時刻，思緒才終於跟上身體的節奏",
+    "summary": "我們搭車與飛行得越來越快，心卻常常跟不上身體的速度。今日四書從紐約人行道的街道芭蕾、大腦神經學的健走益處、哲學家的山林漫步，一路走到橫跨英倫的徒步朝聖，找回屬於人類最自然、也最清醒的移動步速。",
+    "synthesis": [
+      "城市規劃學告訴我們，真正安全且充滿生命力的街區，是靠無數行人眼神交會出的「街道芭蕾」支撐起來的。",
+      "神經科學證實，每小時四到五公里的步行節奏，正是大腦啟動創意聯想與修復情緒的最佳頻率。",
+      "哲學史提醒我們，散步不是為了趕往終點，而是讓人在擺脫目的性的行走中重新屬於自己。",
+      "文學小說則證明，有時不需要宏大的理由，只要一步接一步走下去，心裡糾結已久的重量就會在路上悄悄鬆開。"
+    ],
+    "dailyPrompt": "今天如果不用趕時間、也不戴耳機，你最想沿著家附近哪一條路走二十分鐘？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "城市地理",
+        "angle": "街道生態",
+        "title": "偉大城市的誕生與衰亡",
+        "originalTitle": "The Death and Life of Great American Cities",
+        "author": "珍·雅各 (Jane Jacobs)",
+        "year": "1961",
+        "image": "./illustrations/vol09_01_偉大城市的誕生與衰亡.jpg",
+        "context": "1960年代的美國都市計畫界迷信高架橋與推土機重建，沒有建築學院頭銜的記者珍·雅各卻站在格林威治村的人行道上，寫出這本顛覆二十世紀城市規劃的經典。她指出，城市的靈魂不在冰冷的巨型廣場，而在充滿人情與偶遇的混雜街區。",
+        "quotes": [
+          {
+            "text": "一條充滿生氣的街道，總有「街道之眼」在無聲地守護著行人的安全。",
+            "insight": "鄰居推窗澆花、麵包店老闆看門外動靜，這些看似瑣碎的日常視線，比冰冷的監視器更能帶來安全感。"
+          },
+          {
+            "text": "城市需要老建築，因為只有租金低廉的舊屋，才能養活充滿創意的新想法。",
+            "insight": "如果一條街全被高價玻璃帷幕取代，獨立書店、手作工坊與特色小店便再也沒有容身之處。"
+          },
+          {
+            "text": "人行道上每天上演著一場錯綜複雜、卻無比和諧的「街道芭蕾」。",
+            "insight": "清晨開店、午後孩童奔跑、傍晚鄰居寒暄，正是這些各自忙碌又彼此照應的微互動，讓城市真正活了起來。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、混雜用途才有的全天候活力",
+            "body": "單一功能的辦公區一到晚上就變成空城，純住宅區白天又冷清寂寞。珍·雅各強調，唯有把住宅、小店、咖啡館與工作室混在一起，街道才會在早中晚不同時段都有人走動，自然維持安全與溫度。"
+          },
+          {
+            "title": "二、短街廓帶來的轉角驚喜",
+            "body": "又長又筆直的大馬路讓人只想低頭趕路，小巧密集的街廓與轉角卻會不斷邀請行人拐彎探索。當走路變成一場充滿變化的散步，人與人的偶遇機會也會隨之倍增。"
+          },
+          {
+            "title": "三、由下而上的城市自我修復",
+            "body": "真正好的街區無法靠辦公室裡的模型強行設計出來，它必須尊重居民長年累積的生活紋理。保護一條老街、保留一排騎樓樹蔭，往往比蓋一座昂貴的地標更能留住城市靈魂。"
+          }
+        ],
+        "factTitle": "特殊 Information：拯救格林威治村的「草根媽媽」",
+        "factBody": "寫作本書前，珍·雅各只是一位住在紐約格林威治村的雜誌編輯與三個孩子的母親。當時權勢極大的都市計畫官員羅伯特·摩西欲興建貫穿村子與華盛頓廣場公園的高速公路，她號召鄰居組成抗爭聯盟，最終成功擋下拆遷計畫，改寫了現代都市學的教科書。",
+        "meaning": "用散步的眼睛重新認識你居住的城市，多光顧巷弄裡的小店，你每走一次路，都在替城市的溫度投票。",
+        "takeaways": [
+          "週末刻意挑一條沒走過的小巷散步，觀察沿途一樓店面如何與街道互動",
+          "支持社區裡的獨立小店或菜市場，成為守護街區多樣性的一份子",
+          "評估一個居住環境好不好，先看晚上十點走在人行道上安不安心"
+        ],
+        "artNote": "夕陽磚牆街角麵包店，鄰里寒暄暖意濃",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A lively warm neighborhood street corner at golden hour with classic brick townhouses, a small striped bakery awning, potted flowers on stoops, and neighbors chatting warmly on the sidewalk. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "腦科學",
+        "angle": "行走認知",
+        "title": "讚美走路",
+        "originalTitle": "In Praise of Walking",
+        "author": "尚恩·奧瑪拉 (Shane O'Mara)",
+        "year": "2019",
+        "image": "./illustrations/vol09_02_讚美走路.jpg",
+        "context": "都柏林聖三一學院腦科學教授奧瑪拉，從演化學、解剖學與神經成像出發，寫給久坐現代人的一封健康與心智邀請函。他揭示了人類直立行走數百萬年來刻在基因裡的奇蹟，證明雙腳一邁開，整顆大腦就會切換進截然不同的運轉模式。",
+        "quotes": [
+          {
+            "text": "我們的大腦是在移動中演化出來的，而不是為了一整天坐在椅子上發呆而設計的。",
+            "insight": "長時間久坐會讓身體與思緒同時陷入停滯，起身走動其實是幫大腦重新接上電源。"
+          },
+          {
+            "text": "當雙腳開始規律邁步，大腦會自動進入一種既清醒又放鬆的創意漫遊狀態。",
+            "insight": "許多寫不出方案或想不通的問題，往往在出門走完一圈後自己浮現了答案。"
+          },
+          {
+            "text": "走路是零門檻、沒有任何副作用的抗焦慮良藥，而且隨時隨地都能開始。",
+            "insight": "你不需要昂貴的裝備或健身房會員，只要推開大門邁出第一步，情緒修復就已經啟動。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、海馬迴裡的「內建 GPS」如何抗老",
+            "body": "人類在戶外步行時，大腦海馬迴的網格細胞與位置細胞會不斷記錄地標與方向，這種空間運算能有效刺激神經新生。經常在多變路線散步的人，不僅記憶力更佳，大腦萎縮的速度也明顯更慢。"
+          },
+          {
+            "title": "二、心率、呼吸與思緒的共振節拍",
+            "body": "步行時雙腳交替落地會產生溫和的震動與血液回流，讓前額葉獲得穩定充沛的氧氣。同時，不需要過度耗費意志力的微弱視覺流動，正好讓大腦的預設模式網絡（DMN）自由連結看似無關的靈感。"
+          },
+          {
+            "title": "三、和朋友並肩走路的溝通魔力",
+            "body": "心理學與神經科學都發現，比起面對面坐在會議室裡大眼瞪小眼，並肩散步能大幅降低防備心。因為視線望向共同的前方風景，對話會變得更坦誠、流動且不具壓迫感。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「每小時 5 公里」是神聖步速",
+        "factBody": "人類在平滑地面上最省力的自然步行速度大約落在每小時四點五至五公里之間。在這個步速下，擺動雙臂與跨步的鐘擺效應能節省超過六成肌力消耗；許多作家如狄更斯、達爾文與貝多芬，正是每天維持這個步速走上數小時來醞釀作品。",
+        "meaning": "別再把走路當成「沒辦法才做的移動」，把它當成每天最便宜、最高效的大腦保養與情緒排毒。",
+        "takeaways": [
+          "遇到難解的工作卡關時，離開螢幕出去快走或散步十五分鐘，不聽任何 Podcast",
+          "把一對一的困難談話或約會，改約在公園或海濱步道邊走邊聊",
+          "每天刻意提早一站下車，換一條沒走過的街角走回家，給海馬迴新鮮刺激"
+        ],
+        "artNote": "海崖草徑微風拂面，旅人獨行望碧浪",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A solitary traveler walking along a sunlit green coastal cliff path overlooking gentle turquoise waves, wild grasses swaying in the breeze, carrying a small canvas backpack. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "哲學史",
+        "angle": "慢速思考",
+        "title": "走路，也是一種哲學",
+        "originalTitle": "Marcher, une philosophie (A Philosophy of Walking)",
+        "author": "弗雷德里克·格魯 (Frédéric Gros)",
+        "year": "2009",
+        "image": "./illustrations/vol09_03_走路也是一種哲學.jpg",
+        "context": "法國哲學教授格魯本身就是一位熱愛長途徒步的學者。他在書中細數尼采、盧梭、梭羅、康德與甘地如何把雙腳變成思考器官：有人在阿爾卑斯山巔狂奔寫書，有人天天準時走過同一條菩提樹大道，展現出走路與自由之間最深的哲學羈絆。",
+        "quotes": [
+          {
+            "text": "走路不是一項運動，它沒有計時器、沒有觀眾，也沒有任何需要擊敗的對手。",
+            "insight": "一旦把走路變成追求每日幾萬步的績效競賽，我們就又把自由變成了另一場打卡勞動。"
+          },
+          {
+            "text": "當你走進山林數小時後，所有在城市裡顯得天塌下來的大事，都會縮小回原本的尺寸。",
+            "insight": "身體在天地之間變得微小，反而讓心靈從狹窄的執念裡徹底鬆綁出來。"
+          },
+          {
+            "text": "真正徹底的休息，不是癱在沙發上滑手機，而是在沒有目的地的慢走裡重新感覺到「我存在」。",
+            "insight": "走路把時間還給當下：沒有上一秒的懊悔，也沒有下一秒的催促，只有腳底踏實的每一步。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、尼采的「用雙腳寫作」與盧梭的漫遊",
+            "body": "尼采痛恨整天伏案在書桌前悶出來的枯燥思想，他在瑞士山區每天健走六到八小時，隨身帶筆記本寫下靈感；盧梭則視步行作為逃離社會虛偽面具的避風港，只有在鄉間小路上，他的靈魂才真正感到安全。"
+          },
+          {
+            "title": "二、康德的「鐘錶散步」與內在秩序",
+            "body": "與浪漫派相反，哲學家康德每天下午準時四點出門沿著同一條路散步，準時到鄰居能拿他來對錶。這證明散步既可以是毫無羈絆的曠野冒險，也可以是支撐精神自律的日常定海神針。"
+          },
+          {
+            "title": "三、擺脫「效率暴政」的慢速抵抗",
+            "body": "現代社會崇拜速度與即時抵達，但走路強迫我們接受「身體有極限」的事實。五公里的路程無論你多有錢、多焦慮，用走的還是得花上一小時。這種無法被壓縮的時間感，正是治癒心浮氣躁的解藥。"
+          }
+        ],
+        "factTitle": "特殊 Information：索羅的「Sauntering（漫遊）」字源學",
+        "factBody": "美國作家梭羅曾考據英文「Saunter（閒逛漫步）」的字源：它可能源自中世紀稱呼去聖地朝聖的人為「Sainte-Terre-er（聖地行者）」，或是「Sans Terre（沒有土地、四海為家的人）」。這提醒我們，每一次無所求的散步，本質上都是一場迷你的心靈朝聖。",
+        "meaning": "偶爾關掉計步器與運動手錶，允許自己為了「看一朵雲」而不是「消耗卡路里」去走一段路。",
+        "takeaways": [
+          "每週保留一次「不看手錶、不設目的地」的散步，純粹跟著直覺轉彎",
+          "感到情緒被瑣事淹沒時，換上好走的鞋去爬一段緩坡或走完一條長堤",
+          "為自己建立一段像康德一樣的固定每日散步路線，觀察它一年四季的變化"
+        ],
+        "artNote": "晨霧松林山徑蜿蜒，行者緩步望雲谷",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A quiet thinker walking slowly along a misty alpine mountain trail at dawn, tall pine trees and soft golden clouds drifting across a serene valley below. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "徒步紀行",
+        "angle": "療癒旅程",
+        "title": "一個人的朝聖",
+        "originalTitle": "The Unlikely Pilgrimage of Harold Fry",
+        "author": "蕾秋·喬伊斯 (Rachel Joyce)",
+        "year": "2012",
+        "image": "./illustrations/vol09_04_一個人的朝聖.jpg",
+        "context": "英國作家蕾秋·喬伊斯原本是廣播劇編劇，這部入圍布克獎的處女作靈感來自她罹癌的父親。故事講述退休老人哈洛收到二十年未見的舊友垂危來信，原本只是出門寄信，卻在加油站店員一句話觸動下，決定一路從英格蘭西南角徒步走到東北角去見她最後一面。",
+        "quotes": [
+          {
+            "text": "只要我一直走下去，她就會一直活著。",
+            "insight": "很多時候支撐人走過漫長黑夜的，不是精密的勝算，而是一份近乎固執的純粹信念。"
+          },
+          {
+            "text": "我們總以為要準備齊全才能出發，其實穿上平時那雙鞋、帶上口袋裡的零錢就已經足夠。",
+            "insight": "過度的行前規劃常常成為拖延的藉口，真正的改變往往始於一個沒有退路的瞬間衝動。"
+          },
+          {
+            "text": "走路把你從過去的愧疚裡一寸一寸洗刷出來，最後只剩下最真實、也最柔軟的自己。",
+            "insight": "八百多公里的風雨與水泡，讓哈洛終於有勇氣直視與妻子、兒子之間埋藏數十年的傷口。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、一場毫無準備的出走",
+            "body": "六十五歲的哈洛沒帶地圖、沒穿登山靴，只穿著一雙帆船鞋就踏上超過一千公里的路程。他在路上挨餓、迷路、腳底起水泡，卻也因此被迫放下退休老人的體面與矜持，重新學會向陌生人求助。"
+          },
+          {
+            "title": "二、路上遇見的微小善意",
+            "body": "從孤單的加油站女孩、失去兒子的陌生母親，到熱心的背包客，哈洛在路上聽見無數普通人的心碎與秘密。每個人都背負著看不見的傷口在走路，傾聽別人讓他明白自己並不孤單。"
+          },
+          {
+            "title": "三、終點不在遠方，而在與自己和解",
+            "body": "這場徒步表面上是為了拯救遠方的舊友，實際上卻是哈洛為了彌補自己一輩子的怯懦與逃避。當他終於走進終點小鎮時，他與分居般的妻子也透過距離與思念，重新找回了彼此的手。"
+          }
+        ],
+        "factTitle": "特殊 Information：現實中真的存在的 627 英里路線",
+        "factBody": "小說中哈洛從德文郡的金斯布里奇（Kingsbridge）走到諾森伯蘭郡的特威德河畔貝里克（Berwick-upon-Tweed），全長約六百二十七英里（超過一千公里）。書出版後，真的有不少英國讀者背起行囊，依循書中描述的鄉間小路完成這段真實朝聖。",
+        "meaning": "當你覺得人生卡在某個愧疚或無力感裡動彈不得時，先讓身體動起來——很多心結是在路上慢慢走散的。",
+        "takeaways": [
+          "別再等「萬事俱備」才開始想做的事，今天就用最輕便的狀態跨出第一步",
+          "試著在一次長距離步行裡，把心裡一直想道歉或感謝的人好好想一遍",
+          "記住那些曾經在低谷裡給過你一句鼓勵的陌生人，並在能力所及時傳遞善意"
+        ],
+        "artNote": "英倫鄉間石牆野花路，老者緩行望燈塔",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. An elderly gentleman in a beige coat and worn walking shoes strolling down a peaceful English country lane bordered by low stone walls and wildflowers toward a distant coastal lighthouse. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
+  },
+  {
+    "vol": "VOL. 10",
+    "date": "2026.12.20",
+    "theme": "寂靜與聲音的療癒力",
+    "headline": "當世界終於安靜下來，我們才聽得見內心真正的和弦",
+    "summary": "在這個充滿通知聲與車水馬龍的時代，耳朵幾乎沒有真正關機的時刻。今天四書從物理聲學奇觀、奧林匹克雨林的絕對寂靜、大腦與音樂的演化共鳴，走到漂泊大西洋的傳奇鋼琴師，帶你重新認識聲音如何撫慰靈魂，以及寂靜為何比黃金更稀缺。",
+    "synthesis": [
+      "聲學物理告訴我們，空間的形狀與材質會雕塑聲音，每一座穹頂與山谷都在替世界調音。",
+      "聲景生態學提醒我們，真正的寂靜不是死寂無聲，而是沒有機械噪音干擾、讓自然微響浮現的純淨場域。",
+      "音樂神經科學證實，人類大腦天生為節奏與預測而設，旋律能直接繞過理性防線撫平焦慮。",
+      "文學小說則示範了極致的專注：八十八個琴鍵看似有限，只要心裡有海，就能彈出無限的宇宙。"
+    ],
+    "dailyPrompt": "今天如果有十分鐘可以完全不聽任何語音、音樂或通知，你想找一個什麼樣的角落聽聽周圍原本的聲音？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "聲學物理",
+        "angle": "空間聽覺",
+        "title": "聲之書",
+        "originalTitle": "The Sound Book: The Science of the Sonic Wonders of the World",
+        "author": "崔佛·考克斯 (Trevor Cox)",
+        "year": "2014",
+        "image": "./illustrations/vol10_01_聲之書.jpg",
+        "context": "英國聲學工程教授考克斯花了好幾年走訪世界各地，尋找人類聽覺史上最奇特的聲音地景——從蘇格蘭地下油庫長達一百多秒的回聲、沙漠裡會低沉轟鳴的沙丘，到倫敦聖保羅大教堂的耳語廊，用科學家的好奇心為世界錄下聲音地圖。",
+        "quotes": [
+          {
+            "text": "我們習慣用眼睛佔領世界，卻忘了耳朵才是感知空間體積與材質最誠實的器官。",
+            "insight": "閉上眼睛站在大教堂或森林裡，單憑回聲的長短與溫度，身體就能精準判斷自己身處何方。"
+          },
+          {
+            "text": "有些房間因為回聲設計得剛剛好，讓站在裡面說話的人覺得自己的聲音突然變溫柔了。",
+            "insight": "環境的聲學特質會悄悄影響情緒，嘈雜刺耳的餐廳讓人焦躁，吸音良好的木屋則令人放鬆。"
+          },
+          {
+            "text": "最動人的聲音奇觀，往往誕生在自然物理與人類建築意想不到的巧合裡。",
+            "insight": "一座廢棄儲水塔或海蝕洞，只要波長與空間尺寸契合，就能像一把巨型樂器般發出共鳴。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、比音樂廳更震撼的地下回聲",
+            "body": "考克斯曾爬進蘇格蘭二戰時期留下的地下巨型儲油庫，開了一槍空包彈，結果回聲足足持續了一百一十二秒，創下世界紀錄。聲音在堅硬光滑的混凝土牆面反覆彈跳，讓人聽見「時間在空間裡慢慢消散」的物理形狀。"
+          },
+          {
+            "title": "二、沙漠為什麼會唱歌？",
+            "body": "全球有數十座沙漠在特定乾旱與風速下，會發出像大提琴或螺旋槳般的低頻嗡鳴。聲學家發現，這是由於億萬顆大小均勻的沙粒同時滑動摩擦，彼此同步共振才放大的奇妙合唱。"
+          },
+          {
+            "title": "三、消音室裡的極限安靜",
+            "body": "在鋪滿吸音楔子的極致消音室裡待上幾分鐘，沒有任何外界反射聲後，人會清楚聽見自己血液流動的嘶嘶聲與心臟跳動。原來只要活著，人間就不存在絕對的零分貝。"
+          }
+        ],
+        "factTitle": "特殊 Information：耳朵其實比眼睛更擅長偵測時間",
+        "factBody": "人類視覺每秒大約只能分辨幾十個閃爍畫面，但聽覺系統的時間解析度高達微秒級別——只要聲音到達左耳和右耳的時間差有幾萬分之一秒，大腦就能精準定位聲源方向，這也是人類在演化中躲避掠食者的關鍵天賦。",
+        "meaning": "偶爾從視覺疲勞中抽身，練習「用耳朵散步」，去聽雨滴打在遮雨棚與樹葉上的不同材質音色。",
+        "takeaways": [
+          "走進一個新空間（如美術館或老車站）時，試著聽三秒鐘那裡的回聲質感",
+          "幫常待的書房或臥室鋪一塊地毯、掛上布簾，柔化刺耳的高頻反射聲",
+          "下雨天或清晨開窗五分鐘，專心分辨離你最遠和最近的兩個聲音"
+        ],
+        "artNote": "古石穹頂耳語廊晨光，音叉靜置木凳",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A serene ancient curved stone whispering gallery dome bathed in soft morning light, a brass tuning fork resting on a wooden bench as faint golden air ripples shimmer quietly. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "聲景生態",
+        "angle": "自然靜謐",
+        "title": "一平方英寸的寂靜",
+        "originalTitle": "One Square Inch of Silence",
+        "author": "戈登·漢普頓 (Gordon Hempton)",
+        "year": "2009",
+        "image": "./illustrations/vol10_02_一平方英寸的寂靜.jpg",
+        "context": "艾美獎獲獎聲景生態學家漢普頓，帶著專業錄音器材走遍全球尋找尚未被現代機械噪音入侵的角落。2005年他在美國華盛頓州奧林匹克國家公園的霍河雨林裡，選中一塊苔蘚覆蓋的石頭，發起「一平方英寸的寂靜」保護計畫。",
+        "quotes": [
+          {
+            "text": "寂靜不是聲音的消失，而是所有人工噪音退場後，大地重新開口說話的空間。",
+            "insight": "真正的寂靜裡有風穿過松針、有溪水拍石、有昆蟲振翅，它充滿生命力而非一片死寂。"
+          },
+          {
+            "text": "只要保護住一平方英寸不被飛機航道與引擎聲侵犯，就能連帶守護方圓二十英里的寧靜。",
+            "insight": "聲音沒有邊界，守住核心的安靜角落，周圍整個生態系都會跟著受益。"
+          },
+          {
+            "text": "我們以為噪音只是有點吵，其實它正在悄悄切斷人類與世界共鳴的細微天線。",
+            "insight": "長期暴露在低頻背景噪音裡，會讓交感神經持續緊繃，使人變得易怒且失去耐心。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、消失中的美國最後幾處靜區",
+            "body": "漢普頓統計，在二十世紀初美國還有無數連續數小時聽不到任何人工聲音的地方；但隨著高速公路網與民航航線鋪天蓋地擴張，如今全美境內能維持十五分鐘以上純自然聲景的地點已屈指可數。"
+          },
+          {
+            "title": "二、一顆紅石頭的象徵意義",
+            "body": "在霍河雨林深處，漢普頓並未立起圍欄，只是放上一顆樸素的紅褐色小石頭作為座標。每次有航空器噪音飛越這片山谷，他便去信航空公司與主管機關溝通，最終成功促使多條航線微調高度或繞道。"
+          },
+          {
+            "title": "三、聽覺的「深呼吸」療癒力",
+            "body": "人類在自然聲景裡會感到莫名想哭或徹底放鬆，是因為我們的聽覺器官演化於草原與森林，天生就懂得把蟲鳴鳥叫解讀為「環境安全」的訊號。"
+          },
+          {
+            "title": "四、給城市人的安靜處方",
+            "body": "就算不能天天飛去國家公園，我們依然可以在家裡與通勤途中替耳朵安排「減噪時段」，讓過載的聽覺皮質有機會歸零。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「絕對安靜」反而讓人焦慮，而「自然白噪音」讓人安心",
+        "factBody": "生態學家指出，動物只有在掠食者逼近時才會集體噤聲；因此大自然的法則裡「突然死寂」往往代表危險，而輕微的風聲、葉片沙沙聲與溪水聲才是安全訊號。這解釋了為什麼現代人睡前聽雨聲或海浪聲特別容易入睡。",
+        "meaning": "把「安靜」當成和乾淨空氣、乾淨水源一樣珍貴的稀缺資源，主動保護身邊不被噪音填滿的時刻。",
+        "takeaways": [
+          "找出住家附近最安靜的一個公園長椅或清晨時段，作為每週的「耳朵排毒基地」",
+          "減少把電視或短影音當成「背景音」開著的習慣，試著享受十分鐘的純粹安靜",
+          "出門旅行時少拍幾張照，閉上眼錄下或記住當地清晨三十秒的聲音風景"
+        ],
+        "artNote": "溫帶雨林巨杉掩映，紅石靜卧清溪畔",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A lush green temperate rainforest clearing with towering mossy cedar trees, a single smooth reddish-brown stone resting quietly beside a crystal-clear mountain stream in dappled sunlight. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "音樂神經學",
+        "angle": "大腦共鳴",
+        "title": "為什麼我們需要音樂",
+        "originalTitle": "This Is Your Brain on Music",
+        "author": "丹尼爾·列維廷 (Daniel J. Levitin)",
+        "year": "2006",
+        "image": "./illustrations/vol10_03_為什麼我們需要音樂.jpg",
+        "context": "列維廷的履歷十分傳奇：他年輕時是曾與名團合作的唱片製作人與錄音師，後來重返校園取得認知心理學博士，成為麥基爾大學神經科學教授。他用最親切的語言，解開為什麼幾組空氣振動竟然能讓人落淚、起雞皮疙瘩甚至找回失智記憶。",
+        "quotes": [
+          {
+            "text": "音樂之所以動人，在於它巧妙地操弄了大腦對「下一步會發生什麼」的期待與驚喜。",
+            "insight": "太單調的旋律令人無聊，太混亂的噪音令人焦躁；最好的歌曲永遠在熟悉的規律裡藏著一點恰到好處的轉折。"
+          },
+          {
+            "text": "聽音樂幾乎動員了人類大腦每一個已知區域，比解數學題或下棋都還要全面。",
+            "insight": "從處理節奏的小腦、負責記憶的海馬迴到掌管情緒的杏仁核，一首歌能瞬間點亮整張神經網絡。"
+          },
+          {
+            "text": "對某段旋律的深層熱愛，往往在我們十四歲左右就已經定型刻進大腦裡。",
+            "insight": "青春期分泌的強烈情緒荷爾蒙，會替當時反覆聽過的歌塗上永不褪色的金漆，成為一輩子的安全感按鈕。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、為何副歌重複一百遍還是聽不膩",
+            "body": "人類大腦是一台熱愛預測的機器。當熟悉的副歌即將響起、和弦準時回到主音，大腦獎勵系統會釋放多巴胺，給人一種「猜對了」的掌控感與安心感；而作曲家偶爾延遲一拍解決，更會帶來微小的快感火花。"
+          },
+          {
+            "title": "二、節奏與集體同步的演化密碼",
+            "body": "人類是少數能跟著外部節拍精準點頭或跳舞的物種。一起唱歌、打拍子會促使腦內分泌催產素，這解釋了為何從遠古營火舞會到現代萬人演唱會，音樂始終是快速凝聚陌生人的最強黏著劑。"
+          },
+          {
+            "title": "三、當記憶衰退時，旋律仍留在最後",
+            "body": "臨床神經學常看見阿茲海默症長輩忘了親人的名字，卻依然能完整唱出年輕時的歌謠。因為音樂記憶同時儲存在運動皮質與深層基底核等多條備援路徑裡，極難被徹底抹除。"
+          }
+        ],
+        "factTitle": "特殊 Information：聽歌起「雞皮疙瘩」的大腦秘密",
+        "factBody": "神經成像研究發現，當一段樂曲來到最觸動心弦的轉調或高潮前幾秒，大腦的尾狀核就已經開始預熱釋放多巴胺；等到真正高潮降臨引發雞皮疙瘩（Frisson）時，負責情感快感的伏隔核會瞬間達到峰值，機制幾乎與看見摯愛或美食相同。",
+        "meaning": "善用自己的「情緒歌單」作為日常心理工具：需要專注、哭泣或重振精神時，讓合適的旋律替你帶路。",
+        "takeaways": [
+          "建立三份不同功能的私人歌單：清晨喚醒、深度專注、以及低潮安撫",
+          "遇到壓力大到說不出話時，戴上耳機完整聽完兩首你十四歲到二十歲時最愛的歌",
+          "試著用手指跟著音樂輕敲節拍或哼唱，讓身體而不只是大腦參與這場修復"
+        ],
+        "artNote": "暮色木質琴房暖燈微亮，大提琴靜倚窗旁",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A cozy warm wooden music room at twilight with an open upright piano, a wooden cello leaning softly near a curtained window, and warm amber lamplight glowing gently. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "文學小說",
+        "angle": "生命專注",
+        "title": "海上鋼琴師",
+        "originalTitle": "Novecento",
+        "author": "亞歷山卓·巴瑞科 (Alessandro Baricco)",
+        "year": "1994",
+        "image": "./illustrations/vol10_04_海上鋼琴師.jpg",
+        "context": "義大利當代作家巴瑞科最初將這部作品寫成劇場獨白劇本，由小號手好友回憶他在遠洋郵輪「維吉尼亞號」上遇見的天才鋼琴師「一九〇〇」。這名棄嬰從出生起從未踏上陸地一步，卻在搖晃的大西洋波濤上，彈出了讓全世界都為之屏息的琴聲。",
+        "quotes": [
+          {
+            "text": "鋼琴有八十八個琴鍵，它們是有限的；但你在這有限之上能彈出的音樂，卻是無限的。",
+            "insight": "真正的自由從來不是擁有無限選項，而是在看清邊界之後，依然能把有限的資源活出無限深邃。"
+          },
+          {
+            "text": "陸地上有太多條街道，我不知道該選哪一條，沒有盡頭的城市反而讓我害怕。",
+            "insight": "當世界沒有邊界、所有選擇都向你敞開時，現代人反而容易在無止境的比較裡迷失方向。"
+          },
+          {
+            "text": "只要還有一個好故事，還有人願意聽你講，你就永遠不算真正輸給這個世界。",
+            "insight": "有些靈魂註定不適合岸上的名利賽道，他們存在的意義，就是替匆忙過客留下一段難忘的旋律。"
+          }
+        ],
+        "deepDive": [
+          {
+            "title": "一、在搖晃甲板上長出的絕對平衡",
+            "body": "從未下船的「一九〇〇」把海浪的起伏當成搖籃，他的雙手隨著船身傾斜在黑白琴鍵上滑行，甚至能在暴風雨夜裡把鋼琴鎖扣鬆開，跟著舞廳地板一起滑行演奏。他與大海之間有一種陸地人無法理解的默契。"
+          },
+          {
+            "title": "二、對「無限選擇」的溫柔拒絕",
+            "body": "他曾經站在下船的舷梯走到一半，望著眼前無邊無際、看不到盡頭的紐約高樓與街道，最終轉身走回船上。他不是害怕大海的孤獨，而是恐懼陸地上那種「沒有邊框、永遠不夠好」的現代焦慮。"
+          },
+          {
+            "title": "三、音樂作為記憶與靈魂的容器",
+            "body": "每當船上旅客對著窗外大喊「看到美國了！」，一九〇〇總是默默看著他們激動流淚的臉龐，然後在夜深時把那些人的思念、野心與鄉愁全彈進琴聲裡。郵輪是鐵做的，但他的琴聲讓這座漂浮城市有了體溫。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「有限的八十八鍵」比無限更自由",
+        "factBody": "《海上鋼琴師》於 1998 年由導演托納托雷改編為經典電影《聲光伴我飛》。片中那段「陸地是一艘太大的船」獨白之所以擊中無數當代讀者，正因為在資訊與選擇爆炸的時代，人們越發體會到「主動選擇自己的限制」反而能帶來最深沉的安寧。",
+        "meaning": "不必羨慕別人擁有無窮無盡的舞台與選項；認清屬於自己的那「八十八個琴鍵」，並在裡面彈出最真誠的曲子。",
+        "takeaways": [
+          "找出今年你最想專注的兩三件事，勇敢對其他分散精力的選項說「不了，謝謝」",
+          "在感到選擇焦慮時，提醒自己：真正能走得遠的人，靠的是邊界感而不是貪多",
+          "珍惜身邊那個像小號手一樣，真正聽得懂你生命旋律的朋友"
+        ],
+        "artNote": "古典郵輪夜宴廳月色窗前，獨奏黑鋼琴",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A grand vintage ocean liner ballroom at night with a lone pianist seated at a glossy black grand piano beside tall arched windows overlooking calm moonlit ocean waves. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
   }
 ]
