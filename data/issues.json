@@ -863,5 +863,237 @@
         "image": "./illustrations/vol04_04_長日將盡.jpg"
       }
     ]
+  },
+  {
+    "vol": "VOL. 05",
+    "date": "2026.12.16",
+    "theme": "選擇與遺憾的代價",
+    "headline": "選擇與遺憾的代價：在非理性與道德難題裡，讀懂未竟之路",
+    "summary": "人生是一連串選擇的總和，而遺憾往往緊隨其後。本期結合行為經濟學、決策心理學、倫理哲學與現代小說四本書，拆解人類為何總做出「不理性」的決定，又該如何將懊悔轉化為前行的羅盤。",
+    "synthesis": [
+      "行為經濟學揭示我們並非冷靜精算的機器，心理帳戶與沉沒成本常悄悄替我們做決定。",
+      "決策心理學證明「無怨無悔」反而是盲點，正視遺憾才能看清內心真正重視的價值。",
+      "倫理哲學透過極端兩難逼我們直視選擇背後的道德代價，學習替信念負起責任。",
+      "現代小說則帶我們走進無數平行人生，明白不必活成所有版本，也能擁抱此刻的自己。"
+    ],
+    "dailyPrompt": "如果今晚有一本能翻開「另一個選擇」的書，你最想驗證哪一個當年沒走上的決定？而明天醒來，你想為現在的人生做哪一件微小卻不留遺憾的事？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "行為經濟",
+        "angle": "非理性決策",
+        "title": "不當行為",
+        "originalTitle": "Misbehaving: The Making of Behavioral Economics",
+        "author": "理查·塞勒（Richard H. Thaler）",
+        "year": "2015",
+        "subline": "我們不是冷靜精算的經濟人，而是有偏見與衝動的人類。",
+        "context": "諾貝爾經濟學獎得主塞勒回顧半世紀學術抗爭，推翻「人類永遠理性自利」的傳統假設，用生活實驗揭開人類在花錢、投資與選擇時的種種可愛失誤。",
+        "quotes": [
+          {
+            "text": "傳統經濟學假設我們像愛因斯坦一樣聰明，但現實裡我們只是普通人類。",
+            "insight": "承認人性有限與容易受情緒牽動，不是悲觀，而是設計更聰明生活制度與理財習慣的起點。"
+          },
+          {
+            "text": "沉沒成本之所以困住我們，是因為承認錯誤比繼續虧損更痛。",
+            "insight": "明明難看的電影或消耗人的關係早已不值得，我們卻只因「已經付了錢或時間」而不肯離席。"
+          },
+          {
+            "text": "心理帳戶讓我們對同樣一百元產生截然不同的花法。",
+            "insight": "辛苦加班賺來的錢捨不得花，意外之財卻轉眼揮霍——大腦替錢貼上的隱形標籤，正悄悄左右每個選擇。"
+          },
+          {
+            "text": "只要輕輕推一把選擇架構，人就能在保留自由下做出更好的決定。",
+            "insight": "與其靠意志力苦撐，不如把健康食物擺在視線高度、把儲蓄設成自動扣款，讓環境替自己省力。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、稟賦效應與損失規避：為什麼擁有之後就捨不得放手？",
+            "body": "塞勒發現人們一旦擁有某樣物品（哪怕只是一隻馬克杯），對它的估價就會瞬間高於原本願意買入的價格。這種對「失去」的極度敏感，讓我們在換工作、搬家或賣出虧損股票時猶豫不決，寧願維持現狀也不願承擔變動的風險。"
+          },
+          {
+            "heading": "二、心理帳戶：大腦裡藏著好幾個不互通的玻璃罐",
+            "body": "理性上每塊錢的購買力都相同，但人類會替錢分門別類：「買菜錢」「旅遊基金」「年終獎金」。有人寧願刷高利率卡債，也不肯動用存著低利率的「買房專用帳戶」；看清這些隱形標籤，才能避免被自己的分類法誤導。"
+          },
+          {
+            "heading": "三、當下的我 vs. 未來的我：跨期選擇裡的拔河",
+            "body": "塞勒把人拆成「短視的執行者」與「有遠見的規劃者」。我們今天總覺得下個月會開始運動存錢，到了當天卻又屈服於眼前的舒適。解法不是責怪自己軟弱，而是設計「事前承諾機制」，替未來的自己把退路鎖好。"
+          }
+        ],
+        "factTitle": "一場真實的「馬克杯實驗」，動搖了古典經濟學百年根基",
+        "factBody": "塞勒與康納曼在大學課堂做過一個經典實驗：隨機把印有校徽的馬克杯送給一半學生，接著讓擁有杯子的人開價賣給沒有的人。結果「賣方」的平均開價竟然是「買方」願付價格的兩倍以上。僅僅因為「已經握在手裡」，同一隻杯子的心理價值便憑空翻倍——這項發現成了行為經濟學最著名的基石之一。",
+        "meaning": "認清自己容易受沉沒成本、現狀偏誤與當下衝動影響，能讓我們在重大選擇前多留一拍冷靜：別問「已經投入多少」，只問「如果今天重新開始，我還會選這條路嗎？」",
+        "takeaways": [
+          "面對猶豫不決的投入（課程、物品或關係），問自己一次：「如果今天重來，我還會選它嗎？」",
+          "把想養成的習慣做成「預設選項」（例如晚上先把運動鞋擺在門邊），減少決策摩擦。",
+          "收到意外獎金時先等三天再決定怎麼花，避免「心理帳戶」讓錢不知不覺溜走。"
+        ],
+        "artNote": "木桌上擺著幾個裝滿金色彈珠的標籤玻璃罐與黃銅天平，晨光斜照著核桃與羽毛。",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A charming old-fashioned café table with several small labeled glass jars filled with glowing golden marbles of different sizes, a wooden notebook, and a brass pocket scale balancing tiny acorns and feathers in soft morning light. Strictly no text, no letters, no numbers, no borders, no watermark.",
+        "image": "./illustrations/vol05_01_不當行為.jpg"
+      },
+      {
+        "num": "02",
+        "discipline": "決策心理",
+        "angle": "遺憾心理",
+        "title": "後悔的力量",
+        "originalTitle": "The Power of Regret: How Looking Backward Moves Us Forward",
+        "author": "丹尼爾·品克（Daniel H. Pink）",
+        "year": "2022",
+        "subline": "無怨無悔不是勇氣的證明，往往只是拒絕反思的藉口。",
+        "context": "暢銷作家品克收集了全球一百多個國家、超過兩萬份真實遺憾告白，結合認知神經與社會心理學，替長期被汙名化的「後悔」情緒翻案。",
+        "quotes": [
+          {
+            "text": "無怨無悔不是勇氣的證明，往往只是拒絕反思的藉口。",
+            "insight": "腦神經研究顯示，無法感受後悔反而是腦部損傷的徵兆；健康的心智會透過懊悔校準下一次的方向。"
+          },
+          {
+            "text": "我們最後悔的，往往不是做錯了什麼，而是當初沒有勇氣去試。",
+            "insight": "短期內人們會為行動的失誤懊惱，但把時間拉長到數年後，沒說出口的愛與沒跨出的那一步才最刻骨銘心。"
+          },
+          {
+            "text": "感覺促成思考，而思考促成行動；別逃避後悔，聽聽它想告訴你什麼。",
+            "insight": "後悔是一面鏡子，透過「要是當初……」的刺痛，精準映照出你生命裡真正看重卻忽略了的價值。"
+          },
+          {
+            "text": "四種核心遺憾就像美好人生的負片，反轉過來就是你的渴望清單。",
+            "insight": "看清人們最常後悔的四個領域，就能在為時未晚之前，把時間重新投資在真正重要的人事物上。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、推翻「無悔哲學」：為什麼大腦需要後悔？",
+            "body": "流行文化總歌頌「不要回頭看」，但品克指出後悔是人類演化的高階導航系統。當大腦模擬「要是當初選另一條路」（向上反事實思維），雖然當下會難受，卻能大幅提升未來的決策品質、毅力與問題解決能力。"
+          },
+          {
+            "heading": "二、全球兩萬份告白裡的「四種核心遺憾」",
+            "body": "無論文化與年齡，人類的遺憾幾乎全落在四個維度：沒打好基礎（根基遺憾，如沒存錢或忽略健康）、沒敢冒險追夢（勇氣遺憾）、違背良心（道德遺憾），以及讓重要關係漸行漸遠（人際遺憾）。其中「勇氣」與「人際」最令人長久牽掛。"
+          },
+          {
+            "heading": "三、三步驟轉化後悔：揭露、同理與抽離",
+            "body": "沉溺自責只會消耗能量，品克提出科學解方：先把遺憾具體寫下或說出來（揭露）、像安慰摯友一樣對待當年的自己（同理），最後用第三人稱或十年後視角審視它（抽離），抽出一個今天就能補救的小行動。"
+          }
+        ],
+        "factTitle": "全球超過兩萬份遺憾告白中，排名第一的永遠是「沒敢跨出的勇氣」",
+        "factBody": "品克發起史上最大規模的全球遺憾調查，發現人們在面對「作為」（做錯了）與「不作為」（沒去做）時，長期記憶裡最痛的幾乎都是後者。無論是沒轉行、沒出國讀書，還是沒在關係裂痕擴大前先遞出橄欖枝，那份「本來可以成為另一個自己」的懸念，比失敗本身更難消散。",
+        "meaning": "不必害怕做決定後可能會後悔，因為每一道悔意都在提醒我們什麼才真正值得珍惜——趁現在還來得及，把「要是當初」改寫成「至少我試過」。",
+        "takeaways": [
+          "遇到「道德」或「人際」小遺憾時，今天就發一則簡短真誠的訊息修補，別讓尷尬拖成永遠。",
+          "做生涯大決定時想像「五年後的自己回頭看」，問自己不選哪一邊會更遺憾。",
+          "寫下過去一件懊悔的事，用安慰好朋友的語氣寫一句話給當時的自己，然後抽出一條可執行的補救行動。"
+        ],
+        "artNote": "秋霧草原小徑上，旅人駐足於掛著暖光燈籠的木路牌旁，回望金色腳印後邁向晨光山坡。",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A gentle winding footpath through a misty autumn meadow where a traveler pauses at a wooden signpost with soft glowing lanterns, looking back briefly at warm amber footprints before stepping forward toward a sunlit ridge. Strictly no text, no letters, no numbers, no borders, no watermark.",
+        "image": "./illustrations/vol05_02_後悔的力量.jpg"
+      },
+      {
+        "num": "03",
+        "discipline": "倫理哲學",
+        "angle": "道德代價",
+        "title": "正義：一場思辨之旅",
+        "originalTitle": "Justice: What's the Right Thing to Do?",
+        "author": "邁可·桑德爾（Michael J. Sandel）",
+        "year": "2009",
+        "subline": "每一次真正的選擇，都迫使我們在彼此衝突的價值之間付出代價。",
+        "context": "哈佛大學最受歡迎的政治哲學教授桑德爾，從著名的「電車難題」與真實社會爭議出發，帶領讀者檢視「功利、自由與美德」三大倫理尺度如何左右我們的每個決定。",
+        "quotes": [
+          {
+            "text": "思考正義不是為了背誦標準答案，而是為了看清自己究竟為何而選。",
+            "insight": "許多人憑直覺說「這樣不對」，卻說不出背後依據；思辨能把模糊的直覺鍛鍊成站得住腳的信念。"
+          },
+          {
+            "text": "如果只看大多數人的最大幸福，少數人的尊嚴就可能被當成籌碼。",
+            "insight": "桑德爾藉此點出純粹「功利主義」的盲點：有些選擇就算整體效益更高，仍會踩破不可逾越的人性底線。"
+          },
+          {
+            "text": "真正困難的選擇，從來不是對與錯之爭，而是兩種美德之間的碰撞。",
+            "insight": "忠誠與誠實、效率與公平、個人自由與共同體責任——正因為兩邊都珍貴，取捨才顯得沉重而真實。"
+          },
+          {
+            "text": "人是目的，而不只是他人實現利益的工具。",
+            "insight": "引用康德的道德核心：衡量一個選擇是否經得起考驗，關鍵在於我們是否尊重了每個人的內在價值。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、電車難題與功利主義：數字能衡量生命的重量嗎？",
+            "body": "失控電車迎面衝向五名工人，拉動拉桿改道卻會撞死另一人——你拉不拉？若換成把一個胖子推下天橋擋車呢？桑德爾用這個經典兩難揭露：多數人表面上認同邊沁「救五人勝過救一人」的結果計算，但內心深處仍抗拒把無辜者當成工具。"
+          },
+          {
+            "heading": "二、自由至上主義 vs. 康德：選擇自由的邊界在哪裡？",
+            "body": "只要雙方自願，器官買賣、代理孕母或天價防災物資都算正義嗎？自由至上主義者認為市場自願交易就是正義；但康德派提醒：當貧窮或絕境逼使人別無選擇時，「自願」其實並不真正自由，某些價值不該被標上價格。"
+          },
+          {
+            "heading": "三、羅爾斯的無知之幕與亞里斯多德的美德召喚",
+            "body": "如果不知道自己出生後會是富豪還是弱勢、聰明還是體弱，我們會共同設計怎樣的社會規則？桑德爾最終引領我們回到公共對話：好的選擇不只計算個人利害，更關乎我們想成為怎樣的人、活在怎樣的共同體裡。"
+          }
+        ],
+        "factTitle": "一門只有十五人選修的哲學課，如何變成風靡全球的公共思辨現場？",
+        "factBody": "1980 年桑德爾剛在哈佛開授「正義」課時，教室裡只有十幾名學生；後來這門課年年爆滿超過千人，2009 年更成為哈佛史上第一門向全球電視與網路公開的大學課程。他從不直接給出「正確答案」，而是用海嘯災後哄抬物價、職業球星高薪等日常新聞，讓台下上千名學生在針鋒相對中看見自己價值觀的盲點。",
+        "meaning": "生活裡沒有真正的「無知之幕」，但每次面臨兩難取捨時，停下來問自己「我是在算計利益，還是在守護某種我認同的價值」，能讓每個決定都多一分清醒與坦蕩。",
+        "takeaways": [
+          "下次遇到道德或職場兩難時，試著寫出「如果重效益」與「如果重原則」兩邊各自最强的理由。",
+          "跟意見完全相反的人對話時，先問「他背後想守護的價值是什麼？」而非急著貼標籤。",
+          "留意生活中的「市場邊界」：提醒自己友情、時間與尊嚴，不能全用金錢性價比來衡量。"
+        ],
+        "artNote": "黃昏歐洲山城石階旁，復古電車正駛向分岔鐵軌，暖黃街燈與螢火蟲在野花間微閃。",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A cozy vintage tramway curving through a quiet European hillside town at dusk, a gentle fork in the iron tracks illuminated by warm streetlamps, with tiny fireflies hovering over wildflowers beside the rails. Strictly no text, no letters, no numbers, no borders, no watermark.",
+        "image": "./illustrations/vol05_03_正義一場思辨之旅.jpg"
+      },
+      {
+        "num": "04",
+        "discipline": "現代文學",
+        "angle": "平行人生",
+        "title": "午夜圖書館",
+        "originalTitle": "The Midnight Library",
+        "author": "麥特·海格（Matt Haig）",
+        "year": "2020",
+        "subline": "在生與死之間有一座圖書館，每本書都藏著你沒選過的人生。",
+        "context": "曾深受憂鬱症折磨的英國作家海格，寫下三十五歲女子諾拉在人生谷底走進「午夜圖書館」的奇幻旅程，讓她親身試活無數個「如果當初」的平行版本。",
+        "quotes": [
+          {
+            "text": "你不必理解生命的所有意義，你只需要去活著感受它。",
+            "insight": "我們常以為人生必須達成某個宏大目標才算值得，卻忘了陽光、音樂與陪伴本身的重量。"
+          },
+          {
+            "text": "每一種看似完美的選擇背後，都藏著另一套不為人知的代價。",
+            "insight": "諾拉親身體驗成為奧運選手、搖滾巨星或冰川學者後發現，沒有任何一條路能徹底免疫痛苦與失落。"
+          },
+          {
+            "text": "後悔有時只是大腦的幻覺，讓你誤以為沒走的那條路永遠開滿鮮花。",
+            "insight": "我們總拿別條路的「高光想像」，去對比眼前這條路的「真實狼狽」，這對現在的自己並不公平。"
+          },
+          {
+            "text": "只要還沒走到結局，眼前的這一頁永遠有空間寫下新的可能。",
+            "insight": "停止羨慕平行宇宙裡的另一個自己，把力氣收回來愛護當下正在呼吸的人生，才是真正的救贖。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、厚重的《後悔之書》：被未竟之路壓垮的諾拉",
+            "body": "故事開端，諾拉覺得自己辜負了所有天奮與關係：放棄游泳、退出樂團、沒嫁給前男友、連心愛的貓都意外離世。在時間永遠停在 00:00:00 的午夜圖書館裡，管理員艾姆夫人遞給她一本厚得幾乎拿不動的《後悔之書》，裡面密密麻麻寫滿她這輩子所有自我責備。"
+          },
+          {
+            "heading": "二、試活一百種平行人生：為什麼「最成功」的版本依然空虛？",
+            "body": "諾拉每打開一本綠色精裝書，就瞬間跌入一個沒做錯決定的平行世界：在酒館安穩度日、站上奧運領獎台、成為萬人追捧的搖滾主唱。然而每當她深入其中，總會看見光環背後的代價——孤獨、藥物依賴、或是原本珍視的摯友在那個世界裡早早離世。"
+          },
+          {
+            "heading": "三、圖書館崩塌與重生：把所有「如果」換回「現在」",
+            "body": "在經歷無數次切換後，諾拉終於讀懂書架上的秘密：她並不是想活成某個完美樣板，她只是害怕此刻的疼痛。當她真正升起「想活下去」的念頭，時鐘重新跳動到 00:00:01，《後悔之書》化為灰燼，她回到原本並不完美、卻真實可觸的世界。"
+          }
+        ],
+        "factTitle": "作者把自己的憂鬱症低谷，寫成撫慰全球千萬讀者的平行宇宙寓言",
+        "factBody": "麥特·海格二十四歲時曾因嚴重憂鬱與恐慌症瀕臨崩潰，後來透過閱讀與寫作一步步走出黑暗。《午夜圖書館》靈感正是他對「假如當初選了別條路」的深刻反思——這部作品在 2020 年疫情最孤絕的時刻出版，奪下 Goodreads 年度最佳小說票選冠軍，讓無數陷入自我懷疑的讀者重新與平凡的當下和解。",
+        "meaning": "我們心裡都住著一座看不見的午夜圖書館，偶爾會為沒翻開的綠皮書嘆氣。但這本小說溫柔地抱住我們：沒有哪一條路保證無痛，真正讓人生發光的，是你願意全心投入眼前這一頁。",
+        "takeaways": [
+          "當腦中冒出「要是當初選另一邊就好了」時，提醒自己：那條路只是沒經歷過它的真實煩惱而已。",
+          "寫下一件你現在擁有、卻常習以為常的小幸福（例如一杯熱飲、一段友誼或健康的身體）。",
+          "不必等「成為完美的自己」才開始喜歡現在的人生，今天就為眼前這頁生活做一件溫柔的小事。"
+        ],
+        "artNote": "無邊無際的午夜木質書架間擺滿祖母綠布面精裝書，桌上燭光與攤開的書頁泛著星霧。",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. An endless enchanting midnight library filled with tall wooden bookshelves of emerald green clothbound books stretching into starry mist, warm candlelight floating beside an open glowing book on a wooden reading table. Strictly no text, no letters, no numbers, no borders, no watermark.",
+        "image": "./illustrations/vol05_04_午夜圖書館.jpg"
+      }
+    ]
   }
 ]
