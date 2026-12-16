@@ -225,14 +225,22 @@
   <!-- Sync Settings Modal -->
   <div id="sync-modal" class="modal-backdrop" onclick="if(event.target===this)closeSyncModal()">
     <div class="modal">
-      <h3 style="margin-top:0;font-family:var(--serif);">Google 試算表同步設定</h3>
-      <p style="font-size:13.5px;color:var(--secondary);">貼上「拾書_每日四書資料庫」嘅 Google Apps Script 網頁應用程式網址（以 <code>/exec</code> 結尾），以後每次打開 App 都會自動同步最新一期。</p>
-      <input id="api-url-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);margin-bottom:12px;" />
+      <h3 style="margin-top:0;font-family:var(--serif);">雲端同步狀態</h3>
+      <p style="font-size:13.5px;color:var(--secondary);line-height:1.7;">
+        已開啟<strong>免網址全自動同步</strong>：GitHub Actions 每日會在澳門時間 <strong>09:15</strong> 及 <strong>13:15</strong> 自動讀取「拾書_每日四書資料庫」與 Drive 水彩插畫並更新本 App，<strong>無需填入任何網址</strong>。
+      </p>
       <div id="sync-status" style="font-size:12.5px;color:var(--muted);margin-bottom:14px;"></div>
-      <div style="display:flex;gap:8px;justify-content:flex-end;">
+      <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-bottom:14px;">
         <button class="btn" onclick="closeSyncModal()">關閉</button>
-        <button class="btn btn-primary" onclick="saveAndSync()">儲存並同步</button>
+        <button class="btn btn-primary" onclick="syncNowDirect()">立即從試算表同步</button>
       </div>
+      <details style="border-top:1px solid var(--border);padding-top:10px;font-size:12.5px;color:var(--muted);">
+        <summary style="cursor:pointer;">進階：自訂 Apps Script /exec 網址（可選）</summary>
+        <input id="api-url-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" style="width:100%;padding:9px 11px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);margin:10px 0 8px;" />
+        <div style="display:flex;justify-content:flex-end;">
+          <button class="btn" onclick="saveAndSync()">使用此網址同步</button>
+        </div>
+      </details>
     </div>
   </div>
 
@@ -290,7 +298,8 @@
     }
 
     function openSyncModal() {
-      document.getElementById("api-url-input").value = localStorage.getItem("shishu_api_url") || "";
+      const inp = document.getElementById("api-url-input");
+      if (inp) inp.value = localStorage.getItem("shishu_api_url") || "";
       document.getElementById("sync-modal").classList.add("open");
     }
     function closeSyncModal() {
@@ -301,6 +310,68 @@
       if (!url) return;
       localStorage.setItem("shishu_api_url", url);
       await fetchRemoteIssues(url, true);
+    }
+
+    const PUBLIC_SHEET_ID = "1IVi_xLR1MOXLuppsrUxKlZ-ZNZAd8XKT_bXnmqYgBM8";
+
+    async function syncNowDirect() {
+      const statusEl = document.getElementById("sync-status");
+      if (statusEl) statusEl.textContent = "正在從雲端同步最新期數...";
+      try {
+        // 1. 先抓最新已部署的 ./data/issues.json
+        const localRes = await fetch(`./data/issues.json?t=${Date.now()}`, { cache: "no-store" });
+        let baseList = ISSUES;
+        if (localRes.ok) {
+          const localData = await localRes.json();
+          if (Array.isArray(localData) && localData.length > 0) baseList = localData;
+        }
+
+        // 2. 再直接讀取公開 Google 試算表，安全合併新列
+        const sheetRes = await fetch(`https://docs.google.com/spreadsheets/d/${PUBLIC_SHEET_ID}/gviz/tq?tqx=out:json&t=${Date.now()}`);
+        const text = await sheetRes.text();
+        const start = text.indexOf("{");
+        const end = text.lastIndexOf("}");
+        const byVol = new Map(baseList.map((v) => [v.vol, v]));
+        if (start !== -1 && end !== -1) {
+          const rows = JSON.parse(text.slice(start, end + 1))?.table?.rows || [];
+          for (const r of rows) {
+            const c = r?.c || [];
+            const vol = (c[0]?.v ? String(c[0].v) : "").trim();
+            if (!vol || vol.toLowerCase() === "vol") continue;
+            try {
+              const books = JSON.parse(String(c[7]?.v || "[]"));
+              const syn = c[5]?.v ? JSON.parse(String(c[5].v)) : [];
+              if (Array.isArray(books) && books.length > 0) {
+                byVol.set(vol, {
+                  vol,
+                  date: String(c[1]?.f ?? c[1]?.v ?? ""),
+                  theme: String(c[2]?.v ?? ""),
+                  headline: String(c[3]?.v ?? ""),
+                  summary: String(c[4]?.v ?? ""),
+                  synthesis: syn,
+                  dailyPrompt: String(c[6]?.v ?? ""),
+                  books
+                });
+              }
+            } catch (_) {
+              // 略過舊列截斷的 JSON，保留 baseList 中的完整版本
+            }
+          }
+        }
+        const merged = Array.from(byVol.values()).sort((a, b) => {
+          const na = Number((a.vol.match(/\d+/) || [0])[0]);
+          const nb = Number((b.vol.match(/\d+/) || [0])[0]);
+          return na - nb;
+        });
+        ISSUES = mergeLocalIllustrationPaths(merged);
+        issueIdx = ISSUES.length - 1;
+        bookIdx = 0;
+        quoteIdx = 0;
+        render();
+        if (statusEl) statusEl.textContent = `同步完成！目前已載入共 ${ISSUES.length} 期（最新：${ISSUES[issueIdx].vol}）。`;
+      } catch (err) {
+        if (statusEl) statusEl.textContent = "同步時發生網路錯誤，請稍後再試。";
+      }
     }
 
     function mergeLocalIllustrationPaths(remoteList) {
