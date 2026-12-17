@@ -2159,5 +2159,221 @@
         "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A grand vintage ocean liner ballroom at night with a lone pianist seated at a glossy black grand piano beside tall arched windows overlooking calm moonlit ocean waves. Strictly no text, no letters, no numbers, no borders, no watermark."
       }
     ]
+  },
+  {
+    "vol": "VOL. 11",
+    "date": "2026.12.21",
+    "theme": "專注力保衛戰",
+    "headline": "在演算法搶奪注意力的時代，如何把心神完整還給自己",
+    "summary": "我們每天滑過上百條訊息，卻越來越難安靜讀完十頁書或專心聽完一段話。今日四書跨越正向心理學、科技社會學、東方禪修與文藝復興傳記，帶你拆解大腦進入「心流」的條件、看清注意力被偷走的真相，並從大師的筆記本裡找回深度凝視的能力。",
+    "synthesis": [
+      "認知心理學告訴我們，真正的快樂不在放空偷懶，而在挑戰與能力剛好平衡的「心流」全神貫注中。",
+      "科技社會學揭露，分心並不全是個人意志力薄弱，而是演算法與高速環境聯手收割注意力的系統設計。",
+      "禪修哲學提醒我們，專注不必靠咬牙緊繃，只要把心帶回此刻的一口呼吸與手上的橘子，念頭自然會清澈。",
+      "文藝復興傳記則示範了最高境界的專注：對世界保持無窮好奇，把每一次觀察都當成獨一無二的奇蹟。"
+    ],
+    "dailyPrompt": "今天有哪二十分鐘，你願意把手機放到另一個房間，只專心陪自己做完一件手邊的小事？",
+    "books": [
+      {
+        "num": "01",
+        "discipline": "認知神經",
+        "angle": "心流機制",
+        "title": "心流",
+        "originalTitle": "Flow: The Psychology of Optimal Experience",
+        "author": "米哈里·契克森米哈伊 (Mihaly Csikszentmihalyi)",
+        "year": "1990",
+        "subline": "最優體驗不在被動享樂，而在全神貫注投入挑戰的忘我時刻。",
+        "image": "./illustrations/vol11_01_心流.jpg",
+        "context": "正向心理學奠基人契克森米哈伊訪問了全球數千位攀岩者、外科醫生、棋手與音樂家，追問「人什麼時候最快樂？」他驚訝地發現，人類最深層的滿足感幾乎不發生在躺平休息時，而發生在心智完全投入某項適度困難任務的「心流」狀態。",
+        "quotes": [
+          {
+            "text": "最優體驗不在被動享樂，而在全神貫注投入挑戰的忘我時刻。",
+            "insight": "毫無門檻的娛樂只會讓人越來越空虛；真正能滋養靈魂的，是那些需要動腦、動手、稍微墊起腳尖才能完成的專注時刻。"
+          },
+          {
+            "text": "精神熵會消耗內在秩序，而專注是幫意識重新整理房間的方法。",
+            "insight": "當念頭散亂、焦慮四起時，最好的解藥不是放空，而是選一件有明確目標的事讓注意力聚焦。"
+          },
+          {
+            "text": "決定一個人幸不幸福的，不是發生了什麼事，而是你選擇把注意力放在哪裡。",
+            "insight": "注意力就像心靈的聚光燈，它照亮什麼，你的生命就會由什麼構成。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、挑戰與技能的黃金交叉",
+            "body": "任務太簡單會感到無聊，太困難則會引發焦慮；唯有當眼前的挑戰略高於現有能力一點點，且目標清晰、回饋即時，大腦才會關閉多餘的自我懷疑，順滑進入時間感消失的「心流通道」。"
+          },
+          {
+            "heading": "二、為何下班躺著滑手機反而更累",
+            "body": "契克森米哈伊的經驗取樣研究顯示，人們在休閒看電視時反而常感到空虛與煩躁，因為被動接收資訊無法替意識建立秩序。相反地，下班後煮一頓需要火候的菜、拼圖或練琴，卻能帶來神奇的充電感。"
+          },
+          {
+            "heading": "三、把日常工作改造成心流遊戲",
+            "body": "即使是重複性高的平凡工作，只要替自己設定更細微的品質標準、縮短回饋週期，就能把枯燥勞動轉化為自我鍛鍊的場域。這種「自得其樂的性格」，讓人不依賴外界掌聲也能活得充實。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「意識的頻寬」每秒只有約 110 位元",
+        "factBody": "書中引用資訊心理學研究指出，人類意識在同一時間最多只能處理約每秒 110 位元（bits）的資訊。聽懂一個人說話大約就要佔去 60 位元——這解釋了為什麼我們沒辦法同時專心聽兩個人講話，也說明了為什麼多工切換會讓思考品質瞬間崩盤。",
+        "meaning": "別把最寶貴的「意識頻寬」廉價交給無止境的短訊息，去尋找一件能讓你忘記看時間的手作或嗜好吧。",
+        "takeaways": [
+          "替手邊正在拖延的任務降低難度或拆小步驟，讓它剛好落在「有點挑戰但做得到」的區間",
+          "每天安排三十分鐘「主動式休閒」（如閱讀、做菜、畫畫），取代被動滑手機",
+          "當感到心煩意亂時，做一件有明確終點的小整理（如擦乾淨一張桌子），幫大腦重建秩序"
+        ],
+        "artNote": "暖陽陶藝工作室裡，雙手專注塑出旋轉泥碗",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A sunlit potter's wooden studio where gentle hands shape a spinning clay bowl on a potter's wheel, soft golden dust motes floating in peaceful stillness. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "02",
+        "discipline": "科技社會學",
+        "angle": "注意力掠奪",
+        "title": "誰偷走了你的專注力？",
+        "originalTitle": "Stolen Focus: Why You Can't Pay Attention—and How to Think Deeply Again",
+        "author": "約翰·海利 (Johann Hari)",
+        "year": "2022",
+        "subline": "專注力崩潰不是你個人的意志力缺陷，而是一場被精密設計的環境掠奪。",
+        "image": "./illustrations/vol11_02_誰偷走了你的專注力.jpg",
+        "context": "英國記者海利發現自己越來越無法靜下心讀書，於是先去海邊小鎮強制斷網三個月，接著走訪兩百多位頂尖神經科學家、矽谷前工程師與社會學家，寫成這份對現代分心危機的深度調查報告。",
+        "quotes": [
+          {
+            "text": "專注力崩潰不是你個人的意志力缺陷，而是一場被精密設計的環境掠奪。",
+            "insight": "責怪自己「不夠自律」只會帶來無用愧疚；看清演算法如何靠憤怒與新奇感留住你的眼球，才是奪回主導權的第一步。"
+          },
+          {
+            "text": "每次切換視窗之後，大腦平均需要超過二十分鐘才能重新回到原本的深度思考。",
+            "insight": "以為自己能同時處理五件事其實是幻覺，頻繁切換只會讓大腦整天停留在淺層與疲憊中。"
+          },
+          {
+            "text": "沒有足夠的發呆與心智漫遊，大腦就沒有空間把零碎資訊整合成真正的洞見。",
+            "insight": "被通知聲填滿的通勤與排隊時間，正在悄悄抹殺人類醞釀靈感與同理心的留白。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、「切換成本」與多工處理的代價",
+            "body": "神經科學家向海利展示實驗數據：人類大腦根本無法同時做兩件需要思考的事，所謂多工只是快速切換。每一次跳出訊息通知，都會留下「注意力殘留」，讓你在接下來十幾分鐘裡的智商表現比熬夜還差。"
+          },
+          {
+            "heading": "二、監控資本主義與演算法的獎勵機制",
+            "body": "社交平台的商業模式建立在「停留時間」上，而演算法透過海量數據發現：平靜、理性的內容滑得很快，唯獨憤怒、焦慮與極端對立能讓人停下來。你的情緒波動，正是別人流量報表上的黃金。"
+          },
+          {
+            "heading": "三、從「個人戒斷」到集體環境保護",
+            "body": "海利在海邊斷網三個月後驚喜發現，自己讀長篇小說的能力竟然奇蹟般回來了。但他同時提醒，光靠個人買個定時鎖手機盒是不夠的，就像環境污染一樣，我們也需要為孩子與自己爭取不被演算法全天候入侵的空間。"
+          }
+        ],
+        "factTitle": "特殊 Information：為何「心智漫遊」其實是專注力的好朋友",
+        "factBody": "書中記錄了一個重要轉折：海利原本以為專注就是死盯著螢幕不放，但神經科學家告訴他，大腦在散步、洗澡或望向窗外「發呆」時，反而會開啟整理長期記憶與連結未來計畫的網路。真正摧毀思考力的，是連發呆的五分鐘都被短影音塞滿。",
+        "meaning": "把手機通知關掉大半，不是為了當個苦行僧，而是為了替自己的腦袋重新開一扇面向大海的窗。",
+        "takeaways": [
+          "關閉所有非即時通訊類 App 的紅點與推播通知，改由自己決定何時查看",
+          "每天保留十五分鐘「不帶手機的散步或發呆」，讓大腦有機會消化今天接收的資訊",
+          "把需要深度思考的閱讀或寫作，安排在一天中最安靜、還沒打開社群軟體的早晨"
+        ],
+        "artNote": "海濱木屋門廊茶煙輕裊，紙船隨風飛向晴空",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A quiet seaside wooden porch overlooking a calm ocean horizon, an open blank book and a warm ceramic tea mug on a small table as a gentle breeze carries tiny paper boats toward the sea. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "03",
+        "discipline": "禪修哲學",
+        "angle": "當下覺察",
+        "title": "正念的奇蹟",
+        "originalTitle": "The Miracle of Mindfulness",
+        "author": "一行禪師 (Thich Nhat Hanh)",
+        "year": "1975",
+        "subline": "洗碗的時候只管洗碗，奇蹟不在水上行走，而在平靜地走在大地上。",
+        "image": "./illustrations/vol11_03_正念的奇蹟.jpg",
+        "context": "越戰期間，越南一行禪師寫了一封長信給留守家鄉協助難民的年輕社工，教導他們如何在戰火與高壓忙碌中安住心神。這封充滿溫度的書信後來集結成書，成為把「正念」帶入現代西方日常生活的開山經典。",
+        "quotes": [
+          {
+            "text": "洗碗的時候只管洗碗，奇蹟不在水上行走，而在平靜地走在大地上。",
+            "insight": "如果我們洗碗時想著待會要喝茶，喝茶時又想著明天的工作，那我們其實從未真正活過任何一分鐘。"
+          },
+          {
+            "text": "把一瓣橘子放進嘴裡，如果你全心感受它的香氣與汁液，整顆橘子就是完整的宇宙。",
+            "insight": "專注不是咬緊牙關的軍事訓練，而是放慢半拍，用全部的感官溫柔地觸碰眼前這件小事。"
+          },
+          {
+            "text": "微笑吧，呼吸吧，慢慢走；你不需要趕往任何地方才能成為你自己。",
+            "insight": "當呼吸變得深長平緩，原本在腦中吵鬧不休的擔憂與雜念，會像混濁的泥水一樣自己沉澱下來。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、為了做事而做事，還是為了活著而做事",
+            "body": "現代人習慣把所有日常瑣事（刷牙、等車、洗碗）都當成「趕快做完就能去做下一件事」的障礙。一行禪師指出，這種永遠向前衝的焦躁，讓我們把人生八成的時間都變成了手段，唯有停下來享受過程本身，時間才回到手裡。"
+          },
+          {
+            "heading": "二、用「數息」替狂奔的念頭踩煞車",
+            "body": "當情緒升起或思緒分岔時，不需要強迫自己「什麼都別想」，因為越壓抑越混亂。只要輕輕把注意力放回鼻尖的一呼一吸，像門衛一樣溫柔地看著念頭來去，心自然會找回安穩的錨點。"
+          },
+          {
+            "heading": "三、在極端混亂裡修煉的「正念鐘」",
+            "body": "書中介紹了一個生活小練習：把電話鈴聲、門鈴或紅燈當成「正念的鐘聲」。每當這些日常訊號響起時，先不急著衝過去，而是停頓兩秒、深吸一口氣並微笑，再從容地接起電話或繼續前行。"
+          }
+        ],
+        "factTitle": "特殊 Information：一封寫於戰火邊緣的長信如何改變全球心理學",
+        "factBody": "《正念的奇蹟》最初並不是為了西方中產階級寫的減壓手冊，而是 1974 年一行禪師在流亡期間，用越南文寫給在砲火下照顧孤兒與傷患的社工同修的家書。後來卡巴金等醫學教授深受啟發，才將「正念減壓」系統化引入現代醫院與心理治療。",
+        "meaning": "真正的專注力不在於你多會逼自己衝刺，而在於你能不能在洗一隻碗、剝一顆橘子時，把整顆心安穩地帶回此刻。",
+        "takeaways": [
+          "今天選一件最平凡的家務（如洗碗、泡茶或折衣服），練習不聽音樂、不滑手機，全心完成它",
+          "把每次等紅燈或等待電腦開機的十秒鐘，當成觀察自己一次深呼吸的「正念鐘」",
+          "對走神保持寬容：發現自己分心了，只需輕輕笑一下把注意力帶回來，不必責備自己"
+        ],
+        "artNote": "禪院青竹苔石晨光，木盤靜置剝開的橘子與清茶",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A tranquil Zen garden courtyard with mossy stones and fresh green bamboo, a simple wooden tray holding a peeled tangerine and a warm earthenware teacup in soft morning sunlight. Strictly no text, no letters, no numbers, no borders, no watermark."
+      },
+      {
+        "num": "04",
+        "discipline": "人物傳記",
+        "angle": "深度凝視",
+        "title": "達文西傳",
+        "originalTitle": "Leonardo da Vinci",
+        "author": "華特·艾薩克森 (Walter Isaacson)",
+        "year": "2017",
+        "subline": "天才的秘密不在天賦異稟，而在於對尋常事物永不疲倦的深度凝視。",
+        "image": "./illustrations/vol11_04_達文西傳.jpg",
+        "context": "曾寫過《賈伯斯傳》與《愛因斯坦傳》的傳記大師艾薩克森，翻閱達文西留存下來的七千多頁手稿筆記，拼湊出這位文藝復興全才的真實日常。達文西沒有顯赫學歷，卻憑藉驚人的觀察力與跨界好奇心，成為人類史上最敏銳的觀察者。",
+        "quotes": [
+          {
+            "text": "天才的秘密不在天賦異稟，而在於對尋常事物永不疲倦的深度凝視。",
+            "insight": "別人看一眼就走開的鳥翼拍動或水波漩渦，達文西能站在橋上盯著看整個下午，直到看清背後隱藏的力學結構。"
+          },
+          {
+            "text": "他筆記本裡最動人的一條待辦事項，竟然寫著：『去問問看，啄木鳥的舌頭是什麼形狀？』",
+            "insight": "保持像孩子一樣對世界細節的純粹好奇，是讓專注力永遠不會枯竭的最強引擎。"
+          },
+          {
+            "text": "所有偉大的藝術作品，都始於願意為一抹光影的過渡多停留幾年的耐心。",
+            "insight": "《蒙娜麗莎》在他身邊帶著畫了十幾年，只為了讓嘴角微笑在光學與解剖學上都達到無懈可擊的柔和。"
+          }
+        ],
+        "deepDive": [
+          {
+            "heading": "一、七千頁筆記本裡的「慢速觀察術」",
+            "body": "達文西隨身腰帶上永遠掛著一本小筆記本，裡面混雜著解剖圖、機械齒輪、購物清單與荒誕問題。他從不急著背誦古人權威，而是透過親眼反覆觀察光影如何落在一張臉上、水柱如何撞擊水面，把整個世界變成自己的實驗室。"
+          },
+          {
+            "heading": "二、藝術與科學原是一體兩面",
+            "body": "為了畫出聖母袍子正確的褶皺與聖約翰自然的手勢，達文西親手解剖三十具人類與動物遺體，甚至早於現代醫學發現心臟瓣膜的工作原理。對他而言，畫畫是理解自然規律的方式，而科學是為了讓筆下的生命更真實。"
+          },
+          {
+            "heading": "三、分心與拖延背後的完美主義雙面刃",
+            "body": "艾薩克森並未把達文西神格化：他常因為突然迷上水流動力學或光學，把委託人催交的畫作一拖好幾年，留下許多未完成作品。但正是這份不被世俗時程催促的「深度沉迷」，才讓他畫出超越時代的傑作。"
+          }
+        ],
+        "factTitle": "特殊 Information：達文西如何用肉眼看見比慢動作攝影還細的細節",
+        "factBody": "在沒有高速攝影機的十五世紀，達文西竟能精準畫出蜻蜓四片翅膀如何錯開拍打、以及鳥類降落時羽毛如何分層減速。關鍵在於他自創的「分解觀察法」：把連續動作拆成極細微的瞬間，一次只盯著翼尖或尾羽其中一個局部反覆觀察數十次，直到大腦建立出清晰的動態模型。",
+        "meaning": "當你覺得自己對生活失去熱情或容易分心時，學學達文西——替今天挑一個微小卻具體的疑問，專心去追查它的答案。",
+        "takeaways": [
+          "在手機備忘錄或口袋裡開一個「好奇心清單」，記下每天路過時冒出的奇怪小問題",
+          "看一件作品或一處風景時，試著多停留五分鐘，刻意找出三個第一眼沒看見的細節",
+          "別害怕自己同時喜歡好幾個領域——像達文西一樣跨界連結，往往能激發出最獨特的專注力"
+        ],
+        "artNote": "托斯卡納窗前文藝復興木桌，手稿繪滿鳥翼與水波",
+        "artPrompt": "Warm healing hand-drawn picture-book illustration in soft watercolor and gouache on textured cold-press cream paper, delicate warm sepia ink outlines, poetic Studio Ghibli and classic European storybook aesthetic. A Renaissance artist's wooden desk beside an arched window overlooking misty Tuscan hills, featuring a brass compass, delicate sketches of bird wings and flowing water on cream parchment, and glass jars of natural pigments. Strictly no text, no letters, no numbers, no borders, no watermark."
+      }
+    ]
   }
 ]
