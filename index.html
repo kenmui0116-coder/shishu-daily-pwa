@@ -147,6 +147,19 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
       padding: 22px; max-width: 480px; width: 100%;
     }
+    .back-to-top-wrap {
+      margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border);
+      display: flex; justify-content: center;
+    }
+    .btn-back-to-top {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 20px; min-height: 44px; border-radius: 999px;
+      border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent);
+      font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+      cursor: pointer; transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .btn-back-to-top:hover { background: var(--accent); color: var(--accent-contrast); }
+    .btn-back-to-top:active { transform: scale(0.97); }
   </style>
 </head>
 <body>
@@ -219,6 +232,9 @@
       </div>
       <div style="font-size:12px;font-weight:600;color:var(--accent);letter-spacing:0.1em;margin-bottom:6px;">今日給自己的一句提問</div>
       <blockquote id="daily-prompt" style="margin:0;padding-left:14px;border-left:2.5px solid var(--accent);font-family:var(--serif);font-size:17px;"></blockquote>
+      <div class="back-to-top-wrap">
+        <button type="button" class="btn-back-to-top" onclick="scrollToTop()" aria-label="回到頁面最上方">↑ 回到最上方</button>
+      </div>
     </section>
   </div>
 
@@ -596,6 +612,11 @@
         const savedUrl = localStorage.getItem("shishu_api_url");
         if (savedUrl) fetchRemoteIssues(savedUrl, false);
       });
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      document.documentElement.scrollTo({ top: 0, behavior: "smooth" });
+    }
   </script>
 </body>
 </html>
